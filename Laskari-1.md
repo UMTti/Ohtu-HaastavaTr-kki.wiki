@@ -74,7 +74,31 @@ mene jälleen toiseen kopioon
 huom: koska kyseessä träkkäävä branch, riittää git push
 * tarkastele GitHub-repositoria selaimella, varmista että branchi päivittyy
 
-##4
+##4 epäajantasaisen kopion pushaaminen
+
+Demonstroidaan usein esiintyvää tilannetta, jossa epäajantasaisen repositorion pushaaminen githubissa olevaan etärepositorioon epäonnistuu.
+
+* mene alkuperäiseen repositorion alkuperäisen kopion __master__ haaraan, tee joku muutos, commitoi ja pushaa se githubiin
+* mene toisen kopion __master__-haaraan ja  tee sinne joku muutos 
+* commitoi ja pushaa muutos githubiin
+* kaikki ei kuitenkaan mene hyvin, seurauksena on seuraavantyylinen virheilmoitus:
+
+<pre>
+mbp-18:ohtu-viikko1-2015 mluukkai$ git push
+To git@github.com:mluukkai/ohtu-viikko1-2015.git
+ ! [rejected]        master -> master (fetch first)
+error: failed to push some refs to 'git@github.com:mluukkai/ohtu-viikko1-2015.git'
+hint: Updates were rejected because the remote contains work that you do
+hint: not have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first merge the remote changes (e.g.,
+hint: 'git pull') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+mbp-18:ohtu-viikko1-2015 mluukkai$ 
+</pre>
+
+Virheen syynä on se, että githubissa oleva __master__-haara oli edellä paikallisen repositorion __master__-haaraa. Ongelma korjaantuu tekemällä ensin <code>git pull</code>, ratkaisemalla mahdolliset konfliktit ja pushaamalla sitten uudelleen.
+* eli toimi näin ja varmista, että tekemäsi muutokset menevät githubiin
+
 
 ##5
 
