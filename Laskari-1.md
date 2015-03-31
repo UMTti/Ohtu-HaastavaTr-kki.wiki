@@ -49,6 +49,7 @@ branch githubiin:
 * mene branchiin haara2, lisää sinne tiedosto haara2.txt ja committaa
 * pushaa uudet branchit GitHubiin
 * tarkastele GitHub-repositoria selaimella, varmista että branchit syntyvät ja niillä on haluttu sisältö
+
 kloonaa GitHub-repositoriosta koneellesi toinen kopio
 
 * kuten huomaat, eivät branchit tule kloonattuun kopioon
