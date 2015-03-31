@@ -40,6 +40,8 @@ ja toimi em. artikkelien ohjeen mukaan eli lisää konfliktoinut tiedosto stagin
 
 ##3 Träkkäävät branchit
 
+Sivulla http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches on tietoa remote brancheista. 
+
 ##4
 
 ##5
