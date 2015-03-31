@@ -16,6 +16,7 @@
 * Tee .gitignore-tiedosto, jossa määrittelet että repositorion juurihakemistossa olevat tiedostot joiden pääte on xxx ja hakemisto jonka nimi on target ignoroidaan. Tee repositorioosi xxx -päätteinen tiedosto sekä target -hakemisto joka sisältää jotain. Varmista että gitignore toimii. 
 
 ##2 Gitin branchit
+Jos et tiedä mitä branchit ovat, lue niistä esimerkiksi täältä https://we.riseup.net/debian/git-development-howto . 
 
 ##3
 
