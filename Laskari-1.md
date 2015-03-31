@@ -11,6 +11,8 @@ Luo paikalliselle koneellesi SSH -avain ja lisää se githubiin. SSH -avaimen lu
 
 Konfiguroi nimesi ja emailisi gitiin, jos et ole jo sitä tehnyt. 
 
+Luo repositorio nimeltä ohtu-viikko1, ja kloonaa se koneellesi. 
+
 ##2
 
 ##3
