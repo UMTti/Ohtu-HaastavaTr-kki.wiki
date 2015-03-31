@@ -42,6 +42,35 @@ ja toimi em. artikkelien ohjeen mukaan eli lisää konfliktoinut tiedosto stagin
 
 Sivulla http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches on tietoa remote brancheista. 
 
+branch githubiin:
+
+lisää tehtävien palauttamiseen käyttämäsi GitHub-reposition paikalliseen kopioon branchit haara1 ja haara2
+mene branchiin haara1, lisää sinne tiedosto haara1.txt ja committaa
+mene branchiin haara2, lisää sinne tiedosto haara2.txt ja committaa
+pushaa uudet branchit GitHubiin
+tarkastele GitHub-repositoria selaimella, varmista että branchit syntyvät ja niillä on haluttu sisältö
+kloonaa GitHub-repositoriosta koneellesi toinen kopio
+
+kuten huomaat, eivät branchit tule kloonattuun kopioon
+tee paikalliseen kopioon branch joka "träkkää" GitHub:issa olevan projektisi branchia haara1 (ks. http://git-scm.com/book/en/Git-Branching-Remote-Branches kohta Tracking Branches)
+lisää "träkkäävään" branchiin joku tiedosto, committaa ja pushaa branchi GitHubiin
+tarkastele GitHub-repositoria selaimella, varmista että branchi päivittyy
+mene GitHub-repon alkuperäiseen paikalliseen kopioon
+
+mene branchiin haara1 ja pullaa muutokset GitHub:in vastaavasta branchista
+huom: koska kyseessä ei ole "träkkäävä" branchi, joudut pullaamaan komennolla git pull origin haara1
+mene branchiin haara2, lisää sitten tiedosto, committaa ja pushaa branchi GitHubiin
+huom: koska kyseessä ei ole "träkkäävä" branchi, ei git push riitä vaan joudut määrittelemään branchin jonne push kohdistuu eli antamaan komennon git push origin haara2
+mene jälleen toiseen kopioon
+
+suorita komento git remote show origin
+komento kertoo 'origin':issa eli githubissa olevien branchien ja paikallisten branchien suhteen
+tee sinne GitHub:issa olevan projektisi branchia haara2 träkkäävä branch
+suorita jälleen git remote show origin, mitä muutoksia huomaat?
+tee branchiin muutoksia ja pushaa ne githubiin
+huom: koska kyseessä träkkäävä branch, riittää git push
+tarkastele GitHub-repositoria selaimella, varmista että branchi päivittyy
+
 ##4
 
 ##5
