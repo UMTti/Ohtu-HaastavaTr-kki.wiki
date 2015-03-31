@@ -7,3 +7,7 @@ Ohtun haastavan träkin tarkoituksena on, että kaikentasoiset kehittyisivät ku
 Haastaviin git-laskareihin tulossa lisää: refs, mergetools, git internal, ehkä hooks, git add -i, committien modaus-squash? 
 
 http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html
+
+Muihin tehtäviin: 
+
+Travis/Jenkins. Ajattelin että haastavammalla träkillä tyypit voisivat valita jomman kumman riippuen siitä, kumpaa eivät ole käyttäneet aiemmin. 
