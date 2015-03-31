@@ -38,7 +38,7 @@ ja toimi em. artikkelien ohjeen mukaan eli lisää konfliktoinut tiedosto stagin
 
 
 
-##3
+##3 Träkkäävät branchit
 
 ##4
 
