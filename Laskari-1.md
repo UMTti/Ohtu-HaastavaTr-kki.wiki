@@ -3,7 +3,7 @@
 * Tiedostojen lisääminen staging -alueelle, committaus, pushaus, pullaus
 * Monen kloonin käsittely (ei kuitenkaan vielä konfliktien mergeys)
 * .gitignore -tiedoston toiminta ja sen käyttö
-* Branchien perusteet, itsenäinen opiskelu jos ei ole 
+* Branchien perusteet 
 
 ##1 Gitin perusteet ja .gitignore kertaus
 * Luo account githubiin, jos sinulla ei jo ole. Hae akateemista tunnusta https://github.com/edu , tämän viikon repositorion täytyy kuitenkin olla julkinen. 
