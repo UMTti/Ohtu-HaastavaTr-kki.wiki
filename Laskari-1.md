@@ -4,7 +4,12 @@
 * Monen kloonin käsittely (ei vielä mergeys)
 * .gitignore -tiedoston toiminta ja sen käyttö
 
-##1 
+##1 Gitin perusteet ja .gitignore kertaus
+Luo account githubiin, jos sinulla ei jo ole. Hae akateemista tunnusta https://github.com/edu , tämän viikon repositorion täytyy kuitenkin olla julkinen. 
+
+Luo paikalliselle koneellesi SSH -avain ja lisää se githubiin. SSH -avaimen luomisesta lisää täällä: http://www.cs.helsinki.fi/group/kuje/compfac/ssh_avain.html . 
+
+Konfiguroi nimesi ja emailisi gitiin, jos et ole jo sitä tehnyt. 
 
 ##2
 
