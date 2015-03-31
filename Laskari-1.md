@@ -1,7 +1,7 @@
 ## Oletetut esitiedot git-tehtäviin
 * Repositorion lisääminen gitiin
 * Tiedostojen lisääminen staging -alueelle, committaus, pushaus, pullaus
-* Monen kloonin käsittely (ei vielä mergeys)
+* Monen kloonin käsittely (ei kuitenkaan vielä konfliktien mergeys)
 * .gitignore -tiedoston toiminta ja sen käyttö
 * Branchien perusteet, itsenäinen opiskelu jos ei ole 
 
