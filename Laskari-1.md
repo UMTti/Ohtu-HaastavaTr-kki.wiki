@@ -17,7 +17,24 @@
 * Tee .gitignore-tiedosto, jossa määrittelet että repositorion juurihakemistossa olevat tiedostot joiden pääte on xxx ja hakemisto jonka nimi on target ignoroidaan. Tee repositorioosi xxx -päätteinen tiedosto sekä target -hakemisto joka sisältää jotain. Varmista että gitignore toimii. 
 
 ##2 Konflikti brancheissa 
-Jos et tiedä mitä branchit ovat, lue niistä esimerkiksi täältä https://we.riseup.net/debian/git-development-howto . 
+Jos et tiedä mitä branchit ovat, lue ja opettele niiden perusteet esimerkiksi täältä https://we.riseup.net/debian/git-development-howto . 
+
+tee paikalliseen git-repoon seuraavat
+
+* lisää master-branchiin tiedosto tarkea.txt, kirjota sinne muutama rivi tekstiä ja committaa
+* tee uusi branchi toka, editoi tiedoston tarkea.txt loppua ja committaa
+* mene takaisin master-branchiin, editoi tiedoston tarkea.txt alkua ja committaa
+* mergeä branchin toka sisältö masteriin
+* katso tiedoston tarkea.txt-sisältöä, sen pitäisi sisältää nyt molemmissa brancheissa tehdyt muutokset
+* huom: jo tässä vaiheessa saattaa syntyä konflikti jos olet vahingossa muuttanut merkkejä väärästä kohtaa tiedostoa! Toimi tällöin ao. ohjeen mukaan.
+* lisää jotain tiedoston loppuun ja committaa
+* siirry branchiin toka
+* lisää jotain tiedoston tarkea.txt loppuun ja committaa
+* mergeä branchin master sisältö branchiin toka
+* nyt pitäisi aiheutua konflikti
+* ratkaise konflikti:
+* editoi tiedoston tarkea.txt sisältö haluamaksesi
+ja toimi em. artikkelien ohjeen mukaan eli lisää konfliktoinut tiedosto staging-alueelle ja committoi
 
 
 
