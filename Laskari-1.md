@@ -96,8 +96,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 mbp-18:ohtu-viikko1-2015 mluukkai$ 
 </pre>
 
-Virheen syynä on se, että githubissa oleva __master__-haara oli edellä paikallisen repositorion __master__-haaraa. Ongelma korjaantuu tekemällä ensin <code>git pull</code>, ratkaisemalla mahdolliset konfliktit ja pushaamalla sitten uudelleen.
-* eli toimi näin ja varmista, että tekemäsi muutokset menevät githubiin
+Virheen syynä on se, että githubissa oleva __master__-haara oli edellä paikallisen repositorion __master__-haaraa. Mieti ja etsi tietoa miten korjaisit asian, ja korjaa se. 
 
 
 ##5
