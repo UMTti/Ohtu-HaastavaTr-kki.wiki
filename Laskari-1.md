@@ -56,13 +56,15 @@ kloonaa GitHub-repositoriosta koneellesi toinen kopio
 * tee paikalliseen kopioon branch joka "träkkää" GitHub:issa olevan projektisi branchia haara1 (ks. * http://git-scm.com/book/en/Git-Branching-Remote-Branches kohta Tracking Branches)
 * lisää "träkkäävään" branchiin joku tiedosto, committaa ja pushaa branchi GitHubiin
 * tarkastele GitHub-repositoria selaimella, varmista että branchi päivittyy
-* mene GitHub-repon alkuperäiseen paikalliseen kopioon
+
+mene GitHub-repon alkuperäiseen paikalliseen kopioon
 
 * mene branchiin haara1 ja pullaa muutokset GitHub:in vastaavasta branchista
 huom: koska kyseessä ei ole "träkkäävä" branchi, joudut pullaamaan komennolla git pull origin haara1
 * mene branchiin haara2, lisää sitten tiedosto, committaa ja pushaa branchi GitHubiin
 * huom: koska kyseessä ei ole "träkkäävä" branchi, ei git push riitä vaan joudut määrittelemään branchin jonne push kohdistuu eli antamaan komennon git push origin haara2
-* mene jälleen toiseen kopioon
+
+mene jälleen toiseen kopioon
 
 * suorita komento git remote show origin
 * komento kertoo 'origin':issa eli githubissa olevien branchien ja paikallisten branchien suhteen
