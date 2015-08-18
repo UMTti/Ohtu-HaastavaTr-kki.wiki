@@ -434,7 +434,7 @@ Kun injektoit readerStub-olion testissä Statistics-oliolle, palauttaa se aina s
 ##7 Jenkins 
 
 ##Oletetut esitiedot 
-* Seuraavat tehtävät olettavat että olet aiemmin käyttänyt Jenkinsiä, ja osaat sen perustoiminnot. 
+* Seuraavat tehtävät olettavat että olet aiemmin käyttänyt Jenkinsiä 
 
 Alkuvalmistelut 
 
