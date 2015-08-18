@@ -105,7 +105,7 @@ mbp-18:ohtu-viikko1-2015 mluukkai$
 Virheen syynä on se, että githubissa oleva __master__-haara oli edellä paikallisen repositorion __master__-haaraa. Mieti ja etsi tietoa miten korjaisit asian, ja korjaa se. 
 
 
-##5
+##5 Maven
 
 ##6
 
