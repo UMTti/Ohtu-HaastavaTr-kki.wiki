@@ -431,7 +431,15 @@ public class StaticsticsTest {
 Kun injektoit readerStub-olion testissä Statistics-oliolle, palauttaa se aina saman pelaajalistan.
 
 
-##7
+##7 Jenkins 
+
+## Oletetut esitiedot
+* Seuraavat tehtävät olettavat että olet aiemmin käyttänyt Jenkinsiä, ja osaat sen perustoiminnot. 
+
+* Suomen johtava IaaS-palvelu [UpCloud](http://fi.upcloud.com/) on tarjonnut kurssin käyttöön palvelimen Jenkinsin hostaamista varten, palvelin on osoittessa http://ohtu.jamo.io/
+* luo käyttäjätunnus Jenkinsiin
+
+
 
 ##8
 
