@@ -398,7 +398,7 @@ Osassa *build* määritellään kääntämiseen liittyvien pluginien toimintaa
 
   NHLStatistics-ohjelman yksikkötestaus
 
-* repositorion [https://github.com/mluukkai/ohtu2015/](https://github.com/mluukkai/ohtu2015/) hakemistossa viikko2/Ohtu-NHLStatistics1 on ohjelma, jonka avulla on mahdollista tutkia [http://nhl.com](http://nhl.com)-sivulla olevia pelaajien tilastotietoja
+* repositorion [https://github.com/mluukkai/ohtu2015/](https://github.com/mluukkai/ohtu2015/) hakemistossa viikko2/Ohtu-NHLStatistics1 on ohjelma, jonka avulla on mahdollista tutkia [http://nhl.com](http://nhl.com)-sivulla olevia pelaajien tilastotietoja. Kloonaa repositorio. 
 * tee yksikkötestit luokalle Statistics
   * testien rivi- ja haarautumakattavuuden tulee (Statistics-luokan osalta) olla 100% (mitataan coberturalla, ks. viikko 1)
   * testit eivät saa käyttää verkkoyhteyttä
