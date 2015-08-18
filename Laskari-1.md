@@ -1,3 +1,9 @@
+## Miten viikon 1 tehtävät palautetaan?
+
+GitHubin, Jenkinsin ja lopussa olevan "palautuslomakkeen" avulla! Eli teet kaiken mitä alla sanotaan, se riittää, kenellekään ei tarvitse näyttää mitään.
+
+Tämän viikon tehtävät ovat lähes luennoista riippumattomia, luentomateriaalista ei tehtäviin ole apua, kaikki tarvittava materiaali on linkitettetty tehtävien yhteyteen
+
 ## Oletetut esitiedot git-tehtäviin
 * Repositorion lisääminen gitiin
 * Tiedostojen lisääminen staging -alueelle, committaus, pushaus, pullaus
