@@ -449,7 +449,10 @@ Alkuvalmistelut
 Travis
 
 ##Oletetut esitiedot 
-* Tässä tehtävässä ei esitietovaatimuksia!
+* Tässä tehtävässä ei esitietovaatimuksia
+
+Travis on toinen Continuous Integration -järjestelmä. Kirjaudu sisään Github -tunnuksillasi osoitteessa https://travis-ci.org/. 
+
 
 ##10
 
