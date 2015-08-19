@@ -442,9 +442,15 @@ Alkuvalmistelut
 * luo käyttäjätunnus Jenkinsiin
 
 
-
 ##8
+
+##9
+
+Travis
+
+##Oletetut esitiedot 
+* Tässä tehtävässä ei esitietovaatimuksia!
 
 ##10
 
-##11
+##11 Forkkaus..
