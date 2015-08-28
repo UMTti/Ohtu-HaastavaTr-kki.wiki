@@ -453,7 +453,9 @@ Travis
 
 Travis on toinen Continuous Integration -järjestelmä. Kirjaudu sisään Github -tunnuksillasi osoitteessa https://travis-ci.org/. 
 
-Forkkaa repositorio https://github.com/hy-ohtu/UutisLukija githubissa. Lisää Uutislukijan repo travisiin. 
+Käytämme esimerkkinä Uutislukija -mavenprojektia, jolla on oma github-repositorio. UutisLukija on käyttöliittymä Päivän Uutiset -rajapinnan toteuttavien uutishakuohjelmien uutisten lukemiseen. UutisLukija käyttää maven-riippuvuutenaan Päivän Uutiset -rajapinnan toteuttavaa HackerNewsUutiset -repositoriota, jolla taas on maven-riippuvuutena Päivän Uutiset -rajapinnan repositorio.
+
+Forkkaa https://github.com/hy-ohtu/UutisLukija githubissa. Lisää Uutislukijan repo travisiin.  
 
 ##10
 
