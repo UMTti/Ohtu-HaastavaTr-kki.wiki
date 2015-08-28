@@ -444,9 +444,7 @@ Alkuvalmistelut
 
 ##8
 
-##9
-
-Travis
+##9 Travis
 
 ##Oletetut esitiedot 
 * Tässä tehtävässä ei esitietovaatimuksia
