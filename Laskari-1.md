@@ -453,6 +453,7 @@ Travis
 
 Travis on toinen Continuous Integration -järjestelmä. Kirjaudu sisään Github -tunnuksillasi osoitteessa https://travis-ci.org/. 
 
+Forkkaa repositorio https://github.com/hy-ohtu/UutisLukija githubissa. Lisää Uutislukijan repo travisiin. 
 
 ##10
 
