@@ -463,7 +463,7 @@ Luodaan ensimmäinen "build job" ja määritellään se kääntämään ja testa
 * Build
   * *add build step -> invoke top-level maven targets*
   * maven-targetiksi <code>clean test</code>
-  * klikkaa *advanced* ja määrittele kohtaan *POM* tiedoston pom.xml sijainti projektissasi eli <code>OhtuVarasto/pom.xml</code>
+  * määrittele pom.xml tiedoston sijainti 
   * tallenna ja buildaa, build job -kohtaan pitäisi tulla sininen pallo
 
 **Lisää github-repositoriosi readme.MD-tiedostoon linkki projektisi Jenkins-sivulle!**
