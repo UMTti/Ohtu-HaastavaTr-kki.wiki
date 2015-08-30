@@ -394,6 +394,60 @@ Osassa *build* määritellään kääntämiseen liittyvien pluginien toimintaa
   * kohdan __executions__-alla määritellään, että jetty (eli sovelluksen käyttämä maven-projektiin integroitu web-palvelin) käynnistetään vaiheessa __pre-integration-test__ ja sammutetaan vaiheessa __post-integration-test__, tämä saa aikaan sen, että kun ajetaan integraatiotestejä, eli suoritetaan komento <code>mvn integration-test</code>, on jetty päällä testien ajamisen aikana
 * easyb-pluginin määritellään ajavan testit __integration-test__-vaiheessa
 
+Staattinen analyysi
+
+* tutustu staattisen analyysin työkaluun chekstyleen ks. [http://checkstyle.sourceforge.net/](http://checkstyle.sourceforge.net/)
+* checkstyleä on helppo käyttää maven-projekteissa, sillä checkstyle on valmiiksi konfiguroituna pluginina mavenissa, ks. [http://maven.apache.org/plugins/maven-checkstyle-plugin/](http://maven.apache.org/plugins/maven-checkstyle-plugin/) checkstyleä kannattaa käyttää yhdessä [http://maven.apache.org/plugins/maven-jxr-plugin/](http://maven.apache.org/plugins/maven-jxr-plugin/):n kanssa
+  * jxr:n avulla checkstylen raportista pääsee klikkaamalla vastaaville sorsakoodin riveille
+
+mene nyt johonkin valmiiseen projektiisi, esim. viikon 2 verkkokauppaan
+* kokeile suorittaa <code>mvn jxr:jxr checkstyle:checkstyle</code>
+* avaa raportti selaimella polulta __/target/site/checkstyle.html__
+  * tutki raporttia
+* oletusarvoisesti raportoidaan paljon kaikenlaista ja oleellinen uhkaa hukkua detaljien joukkoon
+
+checkstylen tarkkailemien virheiden joukko on konfiguroitavissa erillisen koniguraatiotiedoston avulla
+* hae repositiorion [https://github.com/mluukkai/ohtu2015/](https://github.com/mluukkai/ohtu2015/) hakemistosta viikko3 konfiguraatiotiedoston pohja __my_checks.xml__, talleta se sopivaan paikkaan, kokeile:
+        <code>mvn jxr:jxr checkstyle:checkstyle -Dcheckstyle.config.location=my_checks.xml</code>       
+* komennossa oleva polku olettaa että konfiguraatiotiedosto sijaitsee projektihakemiston juuressa
+  * saattaa olla, että windowsissa komentoon on lisättävä pari hipsua: <code>mvn jxr:jxr checkstyle:checkstyle -D"checkstyle.config.location=my_checks.xml"</code>  
+  * huom: saattaa olla, että komento ei toimi windowsilla, ongelma ehkä vaan win 8:ssa. jos näin käy, konfiguraatiotiedoston sijainnin voi määritellä pom.xml-tiedostossa seuraavasti:
+
+```XML
+<plugins>
+  <!-- muut mahdolliset pluginit -->
+ 
+  <plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-checkstyle-plugin</artifactId>
+    <version>2.10</version>
+    <configuration>
+      <configLocation>my_checks.xml</configLocation>
+    </configuration>
+  </plugin>
+</plugins>
+```
+
+eli lisää uusi __plugin__-määrittely __plugins__-määrittelyjen sisälle. Jos __plugins__:eja ei ole, joudut lisäämään myös `<plugins>...</plugins>`-tägit. 
+
+* tee alkuperäisestä konfiguraatiotiedostosta kopio, ja poista kopiosta kaikki elementin <code>tree walker</code> sisällä olevat tarkistukset 
+* määrittele tiedostoon seuraavat säännöt (ks. available checks ja standard checks checkstylen [sivuilta](http://checkstyle.sourceforge.net/)):
+  * metodien pituus max 10 riviä (tämä ja seuraavat säännöt määritellään moduulin tree walker sisälle)
+  * ei yli yhtä sisäkkäisiä if:iä
+  * ei sisäkkäisiä for:eja
+  * koodi on oikein sisennettyä
+  * syklomaattinen koodikompleksisuus korkeinaan 3 (selvitä mitä tarkoittaa!)
+  * ei yli 5 rivin copy-pasteja, huom: tätä tarkastusta ei tule laittaa tree-walkerin sisälle vaan "samalle tasolle" walkerin kanssa. Tätä ei löydy enää checkstylen dokumentaatiosta, mutta se on : 
+
+``` XML 
+<module name="StrictDuplicateCode">
+    <property name="min" value="tähän suurin rivimäärä joka hyväksytään"/>
+</module>
+
+```
+  * tee koodiin muutoksia, jolla testaat että rikkoutuvat ehdot huomataan
+
+
 ##6 Yksikkötestaus
 
   NHLStatistics-ohjelman yksikkötestaus
