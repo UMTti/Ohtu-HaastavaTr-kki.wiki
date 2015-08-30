@@ -400,7 +400,7 @@ Staattinen analyysi
 * checkstyleä on helppo käyttää maven-projekteissa, sillä checkstyle on valmiiksi konfiguroituna pluginina mavenissa, ks. [http://maven.apache.org/plugins/maven-checkstyle-plugin/](http://maven.apache.org/plugins/maven-checkstyle-plugin/) checkstyleä kannattaa käyttää yhdessä [http://maven.apache.org/plugins/maven-jxr-plugin/](http://maven.apache.org/plugins/maven-jxr-plugin/):n kanssa
   * jxr:n avulla checkstylen raportista pääsee klikkaamalla vastaaville sorsakoodin riveille
 
-mene nyt johonkin valmiiseen projektiisi, esim. viikon 2 verkkokauppaan
+mene nyt johonkin valmiiseen maven-projektiisi, jos niitä ei ole niin kloonaa https://github.com/hy-ohtu/PaivanUutiset maven-repo koneellesi
 * kokeile suorittaa <code>mvn jxr:jxr checkstyle:checkstyle</code>
 * avaa raportti selaimella polulta __/target/site/checkstyle.html__
   * tutki raporttia
