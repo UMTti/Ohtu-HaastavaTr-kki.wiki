@@ -46,7 +46,7 @@ Konfliktien ratkaisuun voi ja ehkä kannattaakin käyttää gitin **mergetool**-
 
 Konfliktitilanteessa suoritettu komento `git mergetool` avaa mergetyökaluksi määritellyn ulkoisen sovelluksen. Mergetyökalu tarjoavaa konflikteja enemmän tai vähemmän havainnollistavan näkymän mergettäviin haaroihin ja helpottavat näin konfliktien ratkaisua.
 
-Erilaisia mergetyökaluja on olemassa suuri määrä osa niistä on tekstuaalisia ja osa graafisia, esim. laitoksen koneille on oletusarvoisesti asennettu seuraavat: _tortoisemerge, emerge_ ja  _vimdiff_ 
+Erilaisia mergetyökaluja on olemassa suuri määrä. Osa työkaluista on tekstuaalisia ja osa graafisia, esim. laitoksen koneille on oletusarvoisesti asennettu seuraavat: _tortoisemerge, emerge_ ja  _vimdiff_ 
 
 Seuraavassa p4mergetool:
 
