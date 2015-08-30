@@ -468,6 +468,4 @@ Huomasit varmaankin, että buildi ei mennyt läpi ja muuttui punaiseksi. Virheil
 * lisää hakemiston sisälle tiedosto nimeltä viikko1
 * pushaa muutokset githubiin
 * tee forkkaamastasi repositiosta "pull request"
-  * mene selaimella forkkaamaasi repositorioon
-  * paina oikeassa kulmassa olevaa nappia "pull request"
   * anna tehtävistä palautetta avautuvaan lomakkeeseen
