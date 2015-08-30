@@ -42,11 +42,16 @@ tee paikalliseen git-repoon seuraavat
 * editoi tiedoston tarkea.txt sisältö haluamaksesi
 ja toimi em. artikkelien ohjeen mukaan eli lisää konfliktoinut tiedosto staging-alueelle ja committoi
 
-Konfliktien ratkaisuun voi ja ehkä kannattaakin käyttää gitin _mergetool_-komentoa, ks http://git-scm.com/docs/git-mergetool Komento avaa mergetyökaluksi määritellyn sovelluksen. Erilaisia mergetyökaluja on lukuisia, ne tarjoavat konflikteja havainnollistavan näkymän mergettäviin haaroihin
+Konfliktien ratkaisuun voi ja ehkä kannattaakin käyttää gitin **mergetool**-komentoa, ks http://git-scm.com/docs/git-mergetool Konflikititilanteessa suoritettu komento `git mergetool` avaa mergetyökaluksi määritellyn ulkoisen sovelluksen. Mergetyökalu tarjoavaa konflikteja enemmän tai vähemmän havainnollistavan näkymän mergettäviin haaroihin ja helpottavat näin konfliktien ratkaisua.
+
+Erilaisia mergetyökaluja on olemassa suuri määrä osa niistä on tekstuaalisia ja osa graafisia, esim. laitoksen koneille on oletusarvoisesti asennettu seuraavat: _tortoisemerge, emerge_ ja  _vimdiff_ 
+
+Seuraavassa p4mergetool:
 
 ![](https://www.evernote.com/shard/s417/sh/a00d8012-e04c-4640-b53f-487574b5d96e/00e815e2175bf0d071c46462b98e0fa5/deep/0/Menubar-and-tarkea.txt.png)
 
-
+* aiheuta uusi konflikti
+* asenna koneellesi joku mergetyökalu tai käytä jotain olemassa olevaa 
 
 ##3 Träkkäävät branchit
 
