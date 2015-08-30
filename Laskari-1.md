@@ -434,7 +434,7 @@ Kun injektoit readerStub-olion testissä Statistics-oliolle, palauttaa se aina s
 ##7 Jenkins osa 1
 
 ##Oletetut esitiedot 
-* Seuraavat tehtävät olettavat että olet aiemmin käyttänyt Jenkinsiä 
+* Seuraavat tehtävät olettavat että olet aiemmin käyttänyt Jenkinsiä, tai että haet itsenäisesti eri kohdissa tietoa sen käytöstä 
 
 Alkuvalmistelut:
 
@@ -446,10 +446,7 @@ Alkuvalmistelut:
 
 Luodaan ensimmäinen "build job" ja määritellään se kääntämään ja testaamaan OhtuVarasto -repo. Hae osoitteesta https://github.com/mluukkai/ohtu2015/blob/master/viikko1/OhtuVarasto.zip?raw=true löytyvä zipattu paketti, ja luo sille oma uusi repositorio 
 
-* Varmista ensin, että Jenkins on sivun autorefreshaavassa moodissa:
-
-![kuva](https://github.com/mluukkai/ohtu2015/raw/master/images/viikko1-4.png)
-
+* Varmista ensin, että Jenkins on sivun autorefreshaavassa moodissa
 * Luo uusi *free style software project*
   * nimeä projekti muodossa **<käyttäjätunnus>-viikko1**
 * täytä lomakkeesta kohdat:
