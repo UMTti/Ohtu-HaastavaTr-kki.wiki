@@ -78,10 +78,10 @@ mene GitHub-repon alkuperäiseen paikalliseen kopioon
 
 * mene branchiin haara1 ja pullaa muutokset GitHub:in vastaavasta branchista
 huom: koska kyseessä ei ole "träkkäävä" branchi, joudut pullaamaan komennolla git pull origin haara1
-  * kun annat komennon, antaa git vihjeen minkä avulla saat tehtyä branchista träkkäävän
+  * jos suoritat pelkästään komennon git pull komennon, antaa git vihjeen minkä avulla saat tehtyä branchista träkkäävän
 * mene branchiin haara2, lisää sitten tiedosto, committaa ja pushaa branchi GitHubiin
 * huom: koska kyseessä ei ole "träkkäävä" branchi, ei git push riitä vaan joudut määrittelemään branchin jonne push kohdistuu eli antamaan komennon git push origin haara2
-  * myös nyt git ehdottaa komentoa, jolla saat tehtyä branchista träkkäävän
+  * myös tässä tapauksessa antaessasi pelkästään komennon git push, ehdottaa git komentoa, jolla saat tehtyä branchista träkkäävän
 
 mene jälleen toiseen kopioon
 
