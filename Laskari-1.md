@@ -457,6 +457,17 @@ Forkkaa https://github.com/hy-ohtu/UutisLukija githubissa. Ota selvää miten re
 
 Huomasit varmaankin, että buildi ei mennyt läpi ja muuttui punaiseksi. Virheilmoitusta lukemalla saat selville, mistä se johtuu. Ratkaise tilanne käyttämällä .travis_yml-tiedoston before_install asetuksia niin, että lopulta olet asentanut travisissa etukäteen riippuvuuksina tarvittavat repositoriot. 
 
-##10
+##10 
 
-##11 Forkkaus..
+## 11. Forkaa repositorio https://github.com/hy-ohtu/ohtu2015
+
+* forkaa https://github.com/hy-ohtu/ohtu2015 
+* kloonaa forkattu repositorio paikalliselle koneellesi
+* lisää repositorioon hakemisto jonka nimi on muotoa SukunimiEtunimi
+  * eli esim. LuukkainenMatti
+* lisää hakemiston sisälle tiedosto nimeltä viikko1
+* pushaa muutokset githubiin
+* tee forkkaamastasi repositiosta "pull request"
+  * mene selaimella forkkaamaasi repositorioon
+  * paina oikeassa kulmassa olevaa nappia "pull request"
+  * anna tehtävistä palautetta avautuvaan lomakkeeseen
