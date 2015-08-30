@@ -113,7 +113,7 @@ Virheen syynä on se, että githubissa oleva __master__-haara oli edellä paikal
 
 Maven-projekti konfiguroidaan projektin juuressa olevassa pom.xml-tiedostossa.
 
-Tutkitaan hieman viime viikon tehtävissä 7-11 käytetyn projektin eli repositorion [https://github.com/mluukkai/ohtu2015](https://github.com/mluukkai/ohtu2015) hakemistossa __viikko4/LoginWeb2__ olevan projektin pom.xml:in sisältöä.
+Tutkitaan hieman repositorion [https://github.com/mluukkai/ohtu2015](https://github.com/mluukkai/ohtu2015) hakemistossa __viikko4/LoginWeb2__ olevan projektin pom.xml:in sisältöä.
 
 ```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
