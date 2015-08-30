@@ -436,10 +436,39 @@ Kun injektoit readerStub-olion testissä Statistics-oliolle, palauttaa se aina s
 ##Oletetut esitiedot 
 * Seuraavat tehtävät olettavat että olet aiemmin käyttänyt Jenkinsiä 
 
-Alkuvalmistelut 
+Alkuvalmistelut:
 
 * Suomen johtava IaaS-palvelu [UpCloud](http://fi.upcloud.com/) on tarjonnut kurssin käyttöön palvelimen Jenkinsin hostaamista varten, palvelin on osoittessa http://ohtu.jamo.io/
 * luo käyttäjätunnus Jenkinsiin
+* Downloadaa Jenkins Guide osoitteesta http://www.wakaleo.com/books/jenkins-the-definitive-guide
+  * jos et halua täyttää kaikkia lomakkeita, löytyy myös paikallinen kopio [intranetissä](https://www.cs.helsinki.fi/i/mluukkai/jenkins-the-definitive-guide.pdf)
+  * tarkempia ohjeita allaoleviin tehtäviin on Jenkins Guidessa, sivuilla 21-40 tehdään periaatteessa lähes sama kuin alla
+
+Luodaan ensimmäinen "build job" ja määritellään se kääntämään ja testaamaan TODO LISÄÄ LINKKI OHTUVARASTOON
+
+* Varmista ensin, että Jenkins on sivun autorefreshaavassa moodissa:
+
+![kuva](https://github.com/mluukkai/ohtu2015/raw/master/images/viikko1-4.png)
+
+* valitse *new item* ja *free style software project*
+  * nimeä projekti muodossa **<käyttäjätunnus>-viikko1**
+* täytä lomakkeesta kohdat:
+  * laita rasti kohtaan *discard old build* ja merkkaa avautuvaan laatikkoon esim 10
+  * kohtaan *GitHub project* projetkin GitHub-repositorion osoite
+* Source Code Management
+  * valitse *git* ja aseta url 
+
+![kuva](https://github.com/mluukkai/ohtu2015/raw/master/images/viikko1-3.png)
+
+* Build
+  * *add build step -> invoke top-level maven targets*
+  * kohtaan *goals* laitetaan halutut maven-targetit, tällä kertaa <code>clean test</code>
+  * klikkaa *advanced* ja määrittele kohtaan *POM* tiedoston pom.xml sijainti projektissasi eli <code>OhtuVarasto/pom.xml</code>
+  * tämän jälkeen voit sanoa *save*
+* peruskonfiguraatio on valmis, klikkaa *build now*
+* jos kaikki on hyvin, tulee build job -kohtaan sininen pallo
+
+**Lisää github-repositoriosi readme.MD-tiedostoon linkki projektisi Jenkins-sivulle!**
 
 
 ##8
