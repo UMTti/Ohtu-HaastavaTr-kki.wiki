@@ -431,7 +431,7 @@ public class StaticsticsTest {
 Kun injektoit readerStub-olion testissä Statistics-oliolle, palauttaa se aina saman pelaajalistan.
 
 
-##7 Jenkins 
+##7 Jenkins osa 1
 
 ##Oletetut esitiedot 
 * Seuraavat tehtävät olettavat että olet aiemmin käyttänyt Jenkinsiä 
