@@ -507,7 +507,7 @@ Forkkaa https://github.com/hy-ohtu/UutisLukija githubissa. Ota selvää miten re
 
 Huomasit varmaankin, että buildi ei mennyt läpi ja muuttui punaiseksi. Virheilmoitusta lukemalla saat selville, mistä se johtuu. Ratkaise tilanne käyttämällä .travis_yml-tiedoston before_install asetuksia niin, että lopulta olet asentanut travisissa etukäteen riippuvuuksina tarvittavat repositoriot. 
 
-##10 
+##10 Travis osa 2 
 
 ## 11. Forkaa repositorio https://github.com/hy-ohtu/ohtu2015
 
