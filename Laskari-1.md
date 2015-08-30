@@ -484,6 +484,13 @@ jatketaan kokeiluja
  - cobertura-testikattavuus
  - javadoc 
 
+* sekä generoimaan jar-tiedosto projektista
+
+Aktivoi motivaatio Matti:
+
+* Valitse *Post build -actions*:sta kohta *Activate Matti Luukkainen*
+
+
   
   
 
