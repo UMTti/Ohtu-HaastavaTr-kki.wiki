@@ -466,7 +466,22 @@ Luodaan ensimmäinen "build job" ja määritellään se kääntämään ja testa
 **Lisää github-repositoriosi readme.MD-tiedostoon linkki projektisi Jenkins-sivulle!**
 
 
-##8
+## 8. Jenkins, osa 2
+
+jatketaan kokeiluja
+
+* riko projektistasi joku testi, pushaa se githubiin ja tee uudelleen *build now*
+  * huomioi miten Jenkins raportoi tilanteen, katso myös *console outputia* rikki menneestä buildista
+* testitulosten parempi raportointi
+  * valitse *configure* ja laita rasti *post build actions*:in alta löytyvään kohtaan *Publish JUnit test result report*
+  * määrittele testiraporttiesi sijainti, se on todennäköisesti seuraava __OhtuVarasto/target/surefire-reports/TEST-ohtu.ohtuvarasto.VarastoTest.xml__, varmista komennolla <code>tree</code>
+  * talleta ja buildaa taas
+  * tarkista punaisen pallon takaa löytyvästä kohdasta *Test results* miten Jenkins raportoi testituloksen
+* buildaa projektisi vielä kerran
+  * mene build job:in pääsivulle ja refreshaa selain. testien läpimenostatistiikan pitäisi nyt näkyä etusivulla 
+* korjaa rikottu testi, commitoi koodi ja suorita jenkins build uudelleen  
+  
+  
 
 ##9 Travis
 
