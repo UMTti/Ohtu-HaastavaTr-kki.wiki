@@ -541,20 +541,23 @@ Luodaan ensimmäinen "build job" ja määritellään se kääntämään ja testa
 jatketaan kokeiluja
 
 * riko projektistasi joku testi, pushaa se githubiin ja tee uudelleen *build now*
-  * katso *console outputia* rikki menneestä buildista
+  * katso **console outputia** rikki menneestä buildista
 * testitulosten parempi raportointi
   * konfiguroi Jenkins näyttämään JUnit -testiraportit
-  * määrittele testiraporttiesi sijainti, se on todennäköisesti seuraava __OhtuVarasto/target/surefire-reports/TEST-ohtu.ohtuvarasto.VarastoTest.xml__ tai __target/surefire-reports/TEST-ohtu.ohtuvarasto.VarastoTest.xml__ 
+  * saat testiraporttisi sijainnin selville tutkimalla jenkins-projektisi **workspacea**
   * talleta ja buildaa taas
   * tarkista punaisen pallon takaa löytyvästä kohdasta *Test results* miten Jenkins raportoi testituloksen
+  * **console output** ja **workspace** ovat erittäin hyödyllisiä törmätessäsi ongelmiin Jenkinsin konfiguroinnissa!
 * buildaa projektisi vielä kerran
   * mene build job:in pääsivulle ja refreshaa selain. testien läpimenostatistiikan pitäisi nyt näkyä etusivulla, jos statistiikka ei kuitenkaan näy vielä, tee seuraava askel, jossain vaiheessa se alkaa näkymään
 * korjaa rikottu testi, commitoi koodi ja suorita jenkins build uudelleen  
+
 * konfiguroi Jenkins myös näyttämään 
  - cobertura-testikattavuus
  - javadoc 
 
 * sekä generoimaan jar-tiedosto projektista
+ - laita jar-tiedostoon linkki projektisi jenkins-sivulle
 
 Aktivoi motivaatio Matti:
 
