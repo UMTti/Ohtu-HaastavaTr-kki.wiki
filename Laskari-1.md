@@ -557,7 +557,7 @@ jatketaan kokeiluja
  - javadoc 
 
 * sekä generoimaan jar-tiedosto projektista
- - laita jar-tiedostoon linkki projektisi jenkins-sivulle
+
 
 Aktivoi motivaatio Matti:
 
