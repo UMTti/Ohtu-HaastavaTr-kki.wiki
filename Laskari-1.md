@@ -461,14 +461,20 @@ eli lisää uusi __plugin__-määrittely __plugins__-määrittelyjen sisälle. J
   * tee koodiin muutoksia, jolla testaat että rikkoutuvat ehdot huomataan
 
 
-##6 Yksikkötestaus
+##6 Yksikkötestaus ja riippuvuuksien injektointi
 
   NHLStatistics-ohjelman yksikkötestaus
 
 * repositorion [https://github.com/mluukkai/ohtu2015/](https://github.com/mluukkai/ohtu2015/) hakemistossa viikko2/Ohtu-NHLStatistics1 on ohjelma, jonka avulla on mahdollista tutkia [http://nhl.com](http://nhl.com)-sivulla olevia pelaajien tilastotietoja. Kloonaa repositorio. 
 * tee yksikkötestit luokalle Statistics
-  * testien rivi- ja haarautumakattavuuden tulee (Statistics-luokan osalta) olla 100% (mitataan coberturalla, ks. viikko 1)
+  * testien rivi- ja haarautumakattavuuden tulee (Statistics-luokan osalta) olla 100% (mitataan coberturalla, ks. seuraava tehtävä)
   * testit eivät saa käyttää verkkoyhteyttä
+
+  Ohjelman rakenne on tällä hetkellä sellainen, että verkkoyhteyttä käyttämättömien yksikkötestien kirjoittaminen on vaikeaa. 
+
+* Ennen testien kirjoittamista, muuta ohjelman rakennetta, siten että eristät verkosta lukemisen tapahtumaan omassa luokassaan. 
+* Määrittele esim. rajapinta <code>Reader</code>, jonka verkon kanssa kommunikoiva luokka toteuttaa. 
+* Sensijaan että loisit ohjelman eri olioiden riippuvuudet konstruktorissa, _injektoi_ ne olioille ks. https://github.com/mluukkai/ohtu2015/blob/master/web/riippuvuuksien_injektointi.md
   * verkkoyhteyden tarpeen saat eliminoitua luomalla testiä varten rajapinnan Reader-toteuttavan "stubin", jonka sisälle kovakoodaat palautettavan pelaajalistan
   * voit luoda stubin testin sisälle anonyyminä sisäluokkana seuraavasti:
 
@@ -495,7 +501,6 @@ public class StaticsticsTest {
 }
 ```
 
-Kun injektoit readerStub-olion testissä Statistics-oliolle, palauttaa se aina saman pelaajalistan.
 
 
 ##7 Jenkins osa 1
