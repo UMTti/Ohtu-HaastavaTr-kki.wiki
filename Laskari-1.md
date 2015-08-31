@@ -42,6 +42,8 @@ tee paikalliseen git-repoon seuraavat
 * editoi tiedoston tarkea.txt sisältö haluamaksesi
 ja toimi em. artikkelien ohjeen mukaan eli lisää konfliktoinut tiedosto staging-alueelle ja committoi
 
+##3 Mergetool
+
 Konfliktien ratkaisuun voi ja ehkä kannattaakin käyttää gitin **mergetool**-komentoa, ks http://git-scm.com/docs/git-mergetool 
 
 Konfliktitilanteessa suoritettu komento `git mergetool` avaa mergetyökaluksi määritellyn ulkoisen sovelluksen. Mergetyökalu tarjoavaa konflikteja enemmän tai vähemmän havainnollistavan näkymän mergettäviin haaroihin ja helpottavat näin konfliktien ratkaisua.
@@ -55,7 +57,7 @@ Seuraavassa p4mergetool:
 * aiheuta uusi konflikti
 * asenna koneellesi joku mergetyökalu tai käytä jotain olemassa olevaa 
 
-##3 Träkkäävät branchit
+##4 Träkkäävät branchit
 
 Sivulla http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches on tietoa remote brancheista. 
 
@@ -93,7 +95,7 @@ mene jälleen toiseen kopioon
 huom: koska kyseessä träkkäävä branch, riittää git push
 * tarkastele GitHub-repositoria selaimella, varmista että branchi päivittyy
 
-##4 epäajantasaisen kopion pushaaminen
+##5 epäajantasaisen kopion pushaaminen
 
 Demonstroidaan usein esiintyvää tilannetta, jossa epäajantasaisen repositorion pushaaminen githubissa olevaan etärepositorioon epäonnistuu.
 
@@ -118,7 +120,7 @@ mbp-18:ohtu-viikko1-2015 mluukkai$
 Virheen syynä on se, että githubissa oleva __master__-haara oli edellä paikallisen repositorion __master__-haaraa. Mieti ja etsi tietoa miten korjaisit asian, ja korjaa se. 
 
 
-##5 Maven
+##6 Maven
 
 ## Oletetut esitiedot 
 * tree -komennon käyttö 
@@ -461,7 +463,7 @@ eli lisää uusi __plugin__-määrittely __plugins__-määrittelyjen sisälle. J
   * tee koodiin muutoksia, jolla testaat että rikkoutuvat ehdot huomataan
 
 
-##6 Yksikkötestaus ja riippuvuuksien injektointi
+##7 Yksikkötestaus ja riippuvuuksien injektointi
 
   NHLStatistics-ohjelman yksikkötestaus
 
@@ -502,7 +504,7 @@ public class StaticsticsTest {
 
 
 
-##7 Jenkins osa 1
+##8 Jenkins osa 1
 
 ##Oletetut esitiedot 
 * Seuraavat tehtävät olettavat että olet aiemmin käyttänyt Jenkinsiä, tai että haet itsenäisesti eri kohdissa tietoa sen käytöstä 
@@ -537,7 +539,7 @@ Luodaan ensimmäinen "build job" ja määritellään se kääntämään ja testa
 **Lisää github-repositoriosi readme.MD-tiedostoon linkki projektisi Jenkins-sivulle!**
 
 
-## 8. Jenkins, osa 2
+## 9. Jenkins, osa 2
 
 jatketaan kokeiluja
 
@@ -568,7 +570,7 @@ Aktivoi motivaatio Matti:
   
   
 
-##9 Travis
+##10 Travis
 
 ##Oletetut esitiedot 
 * Tässä tehtävässä ei esitietovaatimuksia
@@ -581,7 +583,6 @@ Forkkaa https://github.com/hy-ohtu/UutisLukija githubissa. Ota selvää miten re
 
 Huomasit varmaankin, että buildi ei mennyt läpi ja muuttui punaiseksi. Virheilmoitusta lukemalla saat selville, mistä se johtuu. Ratkaise tilanne käyttämällä .travis_yml-tiedoston before_install asetuksia niin, että lopulta olet asentanut travisissa etukäteen riippuvuuksina tarvittavat repositoriot. 
 
-##10 Travis osa 2 
 
 ## 11. Forkaa repositorio https://github.com/hy-ohtu/ohtu2015
 
