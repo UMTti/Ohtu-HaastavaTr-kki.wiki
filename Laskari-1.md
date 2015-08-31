@@ -420,7 +420,7 @@ mene nyt johonkin valmiiseen maven-projektiisi, jos niitä ei ole niin kloonaa h
 * oletusarvoisesti raportoidaan paljon kaikenlaista ja oleellinen uhkaa hukkua detaljien joukkoon
 
 checkstylen tarkkailemien virheiden joukko on konfiguroitavissa erillisen koniguraatiotiedoston avulla
-* hae repositiorion [https://github.com/mluukkai/ohtu2015/](https://github.com/mluukkai/ohtu2015/) hakemistosta viikko3 konfiguraatiotiedoston pohja __my_checks.xml__, talleta se sopivaan paikkaan, kokeile:
+* talleta osoitteessa [https://github.com/mluukkai/ohtu2015/blob/master/viikko3/my_checks.xml](https://github.com/mluukkai/ohtu2015/blob/master/viikko3/my_checks.xml) oleva konfiguraatiotiedoston pohja __my_checks.xml__ sopivaan paikkaan, kokeile:
         <code>mvn jxr:jxr checkstyle:checkstyle -Dcheckstyle.config.location=my_checks.xml</code>       
 * komennossa oleva polku olettaa että konfiguraatiotiedosto sijaitsee projektihakemiston juuressa
   * saattaa olla, että windowsissa komentoon on lisättävä pari hipsua: <code>mvn jxr:jxr checkstyle:checkstyle -D"checkstyle.config.location=my_checks.xml"</code>  
