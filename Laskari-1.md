@@ -514,7 +514,7 @@ Alkuvalmistelut:
   * jos et halua täyttää kaikkia lomakkeita, löytyy myös paikallinen kopio [intranetissä](https://www.cs.helsinki.fi/i/mluukkai/jenkins-the-definitive-guide.pdf)
   * tarkempia ohjeita allaoleviin tehtäviin on Jenkins Guidessa, sivuilla 21-40 tehdään periaatteessa lähes sama kuin alla
 
-Luodaan ensimmäinen "build job" ja määritellään se kääntämään ja testaamaan OhtuVarasto -repo. Hae osoitteesta https://github.com/mluukkai/ohtu2015/blob/master/viikko1/OhtuVarasto.zip?raw=true löytyvä zipattu paketti, ja luo sille oma uusi repositorio 
+Luodaan ensimmäinen "build job" ja määritellään se kääntämään ja testaamaan OhtuVarasto -repo. Hae osoitteesta https://github.com/mluukkai/ohtu2015/blob/master/viikko1/OhtuVarasto.zip?raw=true löytyvä zipattu paketti, ja luo sille oma uusi GitHub-repositorio 
 
 * Varmista ensin, että Jenkins on sivun autorefreshaavassa moodissa
 * Luo uusi *free style software project*
