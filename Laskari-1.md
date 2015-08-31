@@ -548,7 +548,7 @@ jatketaan kokeiluja
   * talleta ja buildaa taas
   * tarkista punaisen pallon takaa löytyvästä kohdasta *Test results* miten Jenkins raportoi testituloksen
 * buildaa projektisi vielä kerran
-  * mene build job:in pääsivulle ja refreshaa selain. testien läpimenostatistiikan pitäisi nyt näkyä etusivulla 
+  * mene build job:in pääsivulle ja refreshaa selain. testien läpimenostatistiikan pitäisi nyt näkyä etusivulla, jos statistiikka ei kuitenkaan näy vielä, tee seuraava askel, jossain vaiheessa se alkaa näkymään
 * korjaa rikottu testi, commitoi koodi ja suorita jenkins build uudelleen  
 * konfiguroi Jenkins myös näyttämään 
  - cobertura-testikattavuus
