@@ -472,7 +472,8 @@ eli lisää uusi __plugin__-määrittely __plugins__-määrittelyjen sisälle. J
 
   Ohjelman rakenne on tällä hetkellä sellainen, että verkkoyhteyttä käyttämättömien yksikkötestien kirjoittaminen on vaikeaa. 
 * sensijaan että luot verkosta dataa lukevan olion <code>Statistics</code>-luokan konstruktorissa, eristä riippuvuus rajapinnan avulla ja injektoi se konstruktorille, ks.
-https://github.com/mluukkai/ohtu2015/blob/master/web/riippuvuuksien_injektointi.md
+https://github.com/mluukkai/ohtu2015/blob/master/web/riippuvuuksien_injektointi.md. 
+Vihje: muuta koodia niin että riippuvuuksien injektointi on mahdollista 
   * verkkoyhteyden tarpeen saat eliminoitua luomalla testiä varten rajapinnan toteuttavan "stubin", jonka sisälle kovakoodaat palautettavan pelaajalistan
   * voit luoda stubin testin sisälle anonyyminä sisäluokkana seuraavasti (koodissa oletettu että rajapinnan nimi on <code>Reader</code>):
 
