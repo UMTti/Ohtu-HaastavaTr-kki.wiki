@@ -557,7 +557,7 @@ jatketaan kokeiluja
  - javadoc 
 
 * sekä generoimaan jar-tiedosto projektista
-
+ - konfiguroi Jenkins siten, että generoitu jar-tiedosto tulee downloadattavaksi projektin Jenkins-sivulta
 
 Aktivoi motivaatio Matti:
 
