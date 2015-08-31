@@ -473,8 +473,8 @@ eli lisää uusi __plugin__-määrittely __plugins__-määrittelyjen sisälle. J
   Ohjelman rakenne on tällä hetkellä sellainen, että verkkoyhteyttä käyttämättömien yksikkötestien kirjoittaminen on vaikeaa. 
 
 * Ennen testien kirjoittamista, muuta ohjelman rakennetta, siten että eristät verkosta lukemisen tapahtumaan omassa luokassaan. 
-* Määrittele esim. rajapinta <code>Reader</code>, jonka verkon kanssa kommunikoiva luokka toteuttaa. 
-* Sensijaan että loisit ohjelman eri olioiden riippuvuudet konstruktorissa, _injektoi_ ne olioille ks. https://github.com/mluukkai/ohtu2015/blob/master/web/riippuvuuksien_injektointi.md
+  * Määrittele esim. rajapinta <code>Reader</code>, jonka verkon kanssa kommunikoiva luokka toteuttaa. 
+  * Sensijaan että loisit ohjelman eri olioiden riippuvuudet konstruktorissa, _injektoi_ ne olioille ks. https://github.com/mluukkai/ohtu2015/blob/master/web/riippuvuuksien_injektointi.md
   * verkkoyhteyden tarpeen saat eliminoitua luomalla testiä varten rajapinnan Reader-toteuttavan "stubin", jonka sisälle kovakoodaat palautettavan pelaajalistan
   * voit luoda stubin testin sisälle anonyyminä sisäluokkana seuraavasti:
 
