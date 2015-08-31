@@ -580,11 +580,11 @@ Travis on toinen Continuous Integration -järjestelmä. Kirjaudu sisään Github
 Käytämme esimerkkinä Uutislukija -mavenprojektia, jolla on oma github-repositorio. UutisLukija on käyttöliittymä Päivän Uutiset -rajapinnan toteuttavien uutishakuohjelmien uutisten lukemiseen. UutisLukija käyttää maven-riippuvuutenaan Päivän Uutiset -rajapinnan toteuttavaa [HackerNewsUutiset-repositoriota](https://github.com/hy-ohtu/HackerNewsUutiset), jolla taas on maven-riippuvuutena 
 [Päivän Uutiset -rajapinnan repositorio](https://github.com/hy-ohtu/PäivänUutiset)
 
-
 Forkkaa https://github.com/hy-ohtu/UutisLukija githubissa. Ota selvää miten repositorion lisääminen githubista travisiin tapahtuu ja triggeröi ensimmäinen buildi. 
 
 Huomasit varmaankin, että buildi ei mennyt läpi ja muuttui punaiseksi. Virheilmoitusta lukemalla saat selville, mistä se johtuu. Ratkaise tilanne käyttämällä .travis.yml-tiedoston before_install asetuksia niin, että lopulta olet asentanut travisissa etukäteen riippuvuuksina tarvittavat repositoriot. 
 
+Huom. jos tehtävä tuntuu liian haastavalta, kysy vinkkiä kurssin IRC-kanavalta #ohtu2015 @ IRCnet. 
 
 ## 11. Forkaa repositorio https://github.com/hy-ohtu/ohtu2015
 
