@@ -544,7 +544,7 @@ jatketaan kokeiluja
   * katso *console outputia* rikki menneestä buildista
 * testitulosten parempi raportointi
   * konfiguroi Jenkins näyttämään JUnit -testiraportit
-  * määrittele testiraporttiesi sijainti, se on todennäköisesti seuraava __OhtuVarasto/target/surefire-reports/TEST-ohtu.ohtuvarasto.VarastoTest.xml__
+  * määrittele testiraporttiesi sijainti, se on todennäköisesti seuraava __OhtuVarasto/target/surefire-reports/TEST-ohtu.ohtuvarasto.VarastoTest.xml__ tai __target/surefire-reports/TEST-ohtu.ohtuvarasto.VarastoTest.xml__ 
   * talleta ja buildaa taas
   * tarkista punaisen pallon takaa löytyvästä kohdasta *Test results* miten Jenkins raportoi testituloksen
 * buildaa projektisi vielä kerran
