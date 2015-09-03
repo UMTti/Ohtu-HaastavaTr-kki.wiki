@@ -147,6 +147,8 @@ jatketaan edellistä
 
 ##9
 
-##10
+##10 Johdantoa lisensseihin
 
-##11 Lisenssit 
+Lue http://opensource.org/osd-annotated ja kirjoita jokaisesta kohdasta yhden lauseen tiivistys. 
+
+##11 
