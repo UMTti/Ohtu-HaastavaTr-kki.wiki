@@ -161,4 +161,4 @@ Sekä vastaa kysymykseen: kun olet löytänyt sopivan lisenssin, mitä teet kun 
 
 Tee forkattuun ohtu2015 -repoosi kansio viikko2 ja lisää tiedosto sinne.
 
-##11 
+##11 Lisenssit
