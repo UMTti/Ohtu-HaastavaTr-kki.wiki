@@ -186,4 +186,6 @@ Tee forkattuun ohtu2015 -repoosi kansio viikko2 ja lisää tiedosto sinne.
 
 ##11 Lisenssit
 
-[Tmc-server](https://github.com/testmycode/tmc-server) on epäyhteensopiva [eclipsen](https://eclipse.org/legal/eplfaq.php) kanssa. Miksi? Kirjoita syy tiedostoon ja lisää se ohtu2015 -reposi viikko2-kansioon. Huom. tehtävä on haastava. Jos tuntuu ettet pääse alkuun, kysy neuvoa IRC-kanavalta #ohtu2015
+[Tmc-server](https://github.com/testmycode/tmc-server) on epäyhteensopiva [eclipsen](https://eclipse.org/legal/eplfaq.php) kanssa. Miksi? Kirjoita syy tiedostoon ja lisää se ohtu2015 -reposi viikko2-kansioon. 
+
+Huom. tehtävä on haastava. Jos tuntuu ettet pääse alkuun, kysy neuvoa IRC-kanavalta #ohtu2015
