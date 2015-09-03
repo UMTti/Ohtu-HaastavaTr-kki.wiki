@@ -84,7 +84,13 @@ Kannattanee edetä tehtävässä pienin askelin siirtäen yksi luokka kerrallaan
   * muista laittaa <code>@Autowired</code> jokaiseen luokkaan, jolla on riippuvuuksia
 
 
-##5 Git
+##5 Git tägit
+
+* Lue http://git-scm.com/book/en/Git-Basics-Tagging 
+* Forkkaa https://github.com/hy-ohtu/HackerNewsUutiset. Repositorio on tällä hetkellä kelvottomassa kunnossa, Uutinen.java tiedostoja on nimittäin kaksi. Poista forkistasi tarpeeton tiedosto.
+* Tee nykyiseen tilanteeseen tägi nimellä valmisjulkaisu
+* Tee edelliseen commitiin tägi nimellä huonolaatu
+* Committaa ja pushaa muutoksesi sekä tee pull request. Ensimmäinen PR hyväksytään repoon :)  
 
 ##6 Git
 
