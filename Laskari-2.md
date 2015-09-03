@@ -1,5 +1,7 @@
 ## 1. Riippuvuuksien injektointi: Verkkokauppa
 
+##Esitietovaatimukset: Verkkokauppa-sarjassa ei esitietovaatimuksia
+
 Repositorion [https://github.com/mluukkai/ohtu2015/](https://github.com/mluukkai/ohtu2015/) hakemistossa viikko2/Verkkokauppa1 on yksinkertaisen verkkokaupan ohjelmakoodi
 
 * tutustu koodiin, piirrä luokkakaavio ohjelman rakenteesta
