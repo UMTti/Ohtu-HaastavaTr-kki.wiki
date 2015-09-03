@@ -147,7 +147,7 @@ jatketaan edellistä
 
 ##9
 
-##10 Mitä oikeastaan on avoin lähdekoodi 
+##10 Johdantoa lisensseihin
 
 Open Source Initiative on voittoa tuottamaton organisaatio, joka perustettiin vuonna 1998 muinaisen Netscape Communicatorin lähdekoodin julkaisun innoittamana viralliseksi avoimen lähdekoodin asioita ajavaksi organisaatioksi. OSI on aktiivisesti osallistunut avoimen lähdekoodin yhteisön rakennukseen, julkiseen näkyvyyteen sekä koulutukseen. 
 
