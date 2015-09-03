@@ -186,4 +186,4 @@ Tee forkattuun ohtu2015 -repoosi kansio viikko2 ja lisää tiedosto sinne.
 
 ##11 Lisenssit
 
-[Tmc-server](https://github.com/testmycode/tmc-server) on epäyhteensopiva [eclipsen](https://eclipse.org/legal/eplfaq.php) kanssa. Miksi? Vinkki: Katso tmc-serverin lisenssi. Sen jälkeen lue eclipsen linkin sivua koita löytää epäyhteensopivuus. 
+[Tmc-server](https://github.com/testmycode/tmc-server) on epäyhteensopiva [eclipsen](https://eclipse.org/legal/eplfaq.php) kanssa. Miksi? Vinkki: Katso tmc-serverin lisenssi. Sen jälkeen lue eclipsen linkin sivua ja etsi epäyhteensopivuus. 
