@@ -1,5 +1,3 @@
-Laskari 2
-
 ## 1. riippuvuuksien injektointi osa 3: Verkkokauppa
 
 Repositorion [https://github.com/mluukkai/ohtu2015/](https://github.com/mluukkai/ohtu2015/) hakemistossa viikko2/Verkkokauppa1 on yksinkertaisen verkkokaupan ohjelmakoodi
