@@ -45,7 +45,27 @@ Kauppa kauppa              = new Kauppa(varasto, pankki, viitegen);
 
 Kuten huomaamme, alkaa kaupan konfigurointi olla aika vaivalloista...
 
-##3
+## 3 Verkkokauppa siistiksi
+
+Spring tarjoaa pelastuksen käsillä olevaan tilanteeseen.
+
+Lue nyt [sivu](https://github.com/mluukkai/ohtu2015/blob/master/web/riippuvuuksien_injektointi.md) Riippuvuuksien-injektointi kohdasta [Dependency injection Spring-sovelluskehyksessä](https://github.com/mluukkai/ohtu2015/blob/master/web/riippuvuuksien_injektointi.md#dependency-injection-spring-sovelluskehyksess%C3%A4) loppuun asti
+
+*  projektiin on konfiguroitu valmiiksi springin tarvitsemat riippuvuudet, konfiguraatiotiedosto <code>spring-context.xml</code> löytyy hakemiston _src/main/resources_ alta (NetBeansissa tämä löytyy kohdan Other Sources -alta)
+  * *HUOM* mahdolliset virheilmoitukset __"org.springframework... package does not exist"__ katoavat kun buildaat projektin ensimmäisen kerran!
+* ota mallia tehtävän 1 ohjeesta ja konfiguroi verkkokauppa Springin xml-muotoista konfiguraatiota siten, että kauppa-olion luominen onnistuu Springin avulla seuraavasti:
+
+``` java
+public static void main(String[] args) {
+    ApplicationContext ctx = new FileSystemXmlApplicationContext("src/main/resources/spring-context.xml");
+ 
+    Kauppa kauppa = ctx.getBean(Kauppa.class);
+    //...
+}
+```
+
+Kannattanee edetä tehtävässä pienin askelin siirtäen yksi luokka kerrallaan Springin hallinnoinnin alle
+
 
 ##4 Git
 
