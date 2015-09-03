@@ -151,7 +151,7 @@ jatketaan edellistä
 
 Open Source Initiative on voittoa tuottamaton organisaatio, joka perustettiin vuonna 1998 muinaisen Netscape Communicatorin lähdekoodin julkaisun innoittamana viralliseksi avoimen lähdekoodin asioita ajavaksi organisaatioksi. OSI on aktiivisesti osallistunut avoimen lähdekoodin yhteisön rakennukseen, julkiseen näkyvyyteen sekä koulutukseen. 
 
-Lue http://opensource.org/osd-annotated määritelmä avoimesta lähdekoodista ja kirjoita jokaisesta kohdasta yhden lauseen tiivistys. Tee forkattuun ohtu2015 -repoosi kansio viikko2 ja lisää tiedosto sinne.
+Lue http://opensource.org/osd-annotated määritelmä avoimesta lähdekoodista ja kirjoita jokaisesta kohdasta yhden lauseen tiivistys suomeksi. Tee forkattuun ohtu2015 -repoosi kansio viikko2 ja lisää tiedosto sinne.
 
 Ota myös selvää, mitä on 'copyleft' (ei tarvitse kirjoittaa minnekään mitään). 
 
