@@ -125,9 +125,9 @@ jatketaan edellistä
   * nyt sait siirrettyä sopivan osan toisen etärepositorion tavarasta lokaaliin repositorioon!
 * pushaa lokaalin repositorion sisältö sekä originiin että B:hen
 
-##7 Git 
+##7 Git cherrypick 
 
-##8 Git
+##8 Gitin sisäinen toiminta 
 
 ##9
 
