@@ -97,7 +97,33 @@ Huom. Tagit eivät mene automaattisesti etärepositorioihin. Pushaa koodisi gith
 
 * Pushaa muutoksesi sekä tee pull request. Ensimmäinen PR hyväksytään repoon muutokseksi :) 
 
-##6 Git monta etärepositoriota 
+## 6. git: monta etärepositorioa
+
+Tehtävässä oletetaan, että sinulla on 2 repositoria GitHub:issa. Käytetään niistä nimiä A ja B
+
+* kloonaa A koneellesi
+* liitä B paikalliselle koneelle kloonaamaasi repositorioon etärepositorioksi
+  * katso ohje [http://git-scm.com/book/en/Git-Basics-Working-with-Remotes](http://git-scm.com/book/en/Git-Basics-Working-with-Remotes)
+* nyt paikallisella repositoriollasi on kaksi remotea A (nimellä origin) ja B (määrittelemälläsi nimellä)
+  * tarkista komennolla git remote -v että näin todellakin on
+* pullaa B:n master-haaran sisältö paikalliseen repositorioon (komennolla <code>git pull beelleantamasinimi master</code>)
+  * pullaus siis aiheuttaa sen, että etärepositorin master-haara mergetään lokaalin repositorion masteriin, tämä voi aiheuttaa konfliktin, jos, niin ratkaise konflikti!
+* pushaa paikallisen repositorion sisältö A:han eli originiin
+
+jatketaan edellistä
+
+* liitä paikalliseen repositorioosi (edellisen tehtävän A) remoteksi repositorio `git://github.com/mluukkai/ohtu2015.git` esim. nimellä ohtu
+* ei pullata ohtu-repossa olevaa tavaraa lokaaliin, vaan tehdään sille oma träkkäävä branchi:
+  * anna komennot <code>git fetch ohtu</code> ja <code>git checkout -b ohtu-lokaali ohtu/master</code>
+  * varmista komennolla <code>git branch</code> että branchi (nimeltä ohtu-lokaali) syntyi ja että olet branchissa
+  * tee komento <code>ls</code> niin näet, että olet todellakin ohtu-repon lokaalissa kopiossa
+* siirretään (tai otetaan mukaan, alkuperäinen ei häviä) ohtu-lokaali:n hakemisto viikko2 paikallisen repon masteriin:
+  * palaa master-branchiin komennolla <code>git checkout master</code>
+  * liitä branchin ohtu-lokaali hakemisto viikko2 masteriin komennolla <code>git checkout ohtu-lokaali viikko2</code>      
+  * varmista että hakemisto on nyt staging-alueella komennolla <code>git status</code>
+  * committaa
+  * nyt sait siirrettyä sopivan osan toisen etärepositorion tavarasta lokaaliin repositorioon!
+* pushaa lokaalin repositorion sisältö sekä originiin että B:hen
 
 ##7 Git 
 
