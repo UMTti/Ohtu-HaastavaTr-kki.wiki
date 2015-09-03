@@ -130,7 +130,8 @@ jatketaan edellistä
 
 * Lue http://git-scm.com/docs/git-cherry-pick
 * cherry-pickillä saa siis haettua tiettyjen commitien muutoksia nykyiseen tilanteeseen 
-* Tee tehtävän 5 HackerNews -repoon uusi branchi ja siirry siihen. 
+
+Tee tehtävän 5 HackerNews -repoon uusi branchi ja siirry siihen. 
 * Lisää repoon System.out.println("") -rivejä joita ei todellakaan haluta tuotantovalmiiseen softaan lopulta. 
 * Committaa
 * Avaa NetBeansilla HTTPClient -luokka (sama kuin https://github.com/hy-ohtu/HackerNewsUutiset/blob/master/src/main/java/com/mycompany/hackernewsuutiset/HTTPClient.java). 
@@ -141,6 +142,7 @@ jatketaan edellistä
 * Nyt kuitenkin haluaisit refaktoroinnin takaisin koska se oli hyväksi softalle, mutta et halua System.out.println -rivejä. 
 * Cherry-pick auttaa, cherry-pickaa siis commit joka sisälsi refaktorointimuutoksen. 
 * Jos tuli konflikti, ratkaise se. Tarkista vielä, että cherry-pickisi toi ainoastaan refaktorointimuutoksen takaisin. 
+
 * Tee Pull Request refaktorointimuutoksesta. Kaikki repoon liian paljon konflikteja aiheuttamattomat, aikaisemmin tekemättömät refaktoroinnit hyväksytään. 
 
 ##8 Gitin sisäinen toiminta 
