@@ -149,6 +149,6 @@ jatketaan edellistä
 
 ##10 Johdantoa lisensseihin
 
-Lue http://opensource.org/osd-annotated ja kirjoita jokaisesta kohdasta yhden lauseen tiivistys. 
+Lue http://opensource.org/osd-annotated ja kirjoita jokaisesta kohdasta yhden lauseen tiivistys. Tee forkattuun ohtu2015 -repoosi kansio viikko2 ja lisää tiedosto sinne. 
 
 ##11 
