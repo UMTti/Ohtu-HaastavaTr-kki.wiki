@@ -140,6 +140,7 @@ jatketaan edellistä
 * Nyt kuitenkin haluaisit refaktoroinnin takaisin koska se oli hyväksi softalle, mutta et halua System.out.println -rivejä. 
 * Cherry-pick auttaa, cherry-pickaa siis commit joka sisälsi refaktorointimuutoksen. 
 * Jos tuli konflikti, ratkaise se. Tarkista vielä, että cherry-pickisi toi ainoastaan refaktorointimuutoksen takaisin. 
+* Tee Pull Request refaktorointimuutoksesta. Kaikki repoon liian paljon konflikteja aiheuttamattomat, aikaisemmin tekemättömät refaktoroinnit hyväksytään. 
 
 ##8 Gitin sisäinen toiminta 
 
