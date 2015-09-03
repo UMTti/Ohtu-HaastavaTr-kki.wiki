@@ -126,6 +126,7 @@ jatketaan edellistä
 * pushaa lokaalin repositorion sisältö sekä originiin että B:hen
 
 ##7 Git cherrypick & Netbeans Refactor 
+## Esitietovaatimukset: osaat käyttää git log -komentoa 
 
 * Lue http://git-scm.com/docs/git-cherry-pick
 * cherry-pickillä saa siis haettua tiettyjen commitien muutoksia nykyiseen tilanteeseen 
