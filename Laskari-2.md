@@ -90,11 +90,14 @@ Kannattanee edetä tehtävässä pienin askelin siirtäen yksi luokka kerrallaan
 * Forkkaa https://github.com/hy-ohtu/HackerNewsUutiset. Repositorio on tällä hetkellä kelvottomassa kunnossa, Uutinen.java tiedostoja on nimittäin kaksi. Poista forkistasi tarpeeton tiedosto.
 * Tee nykyiseen tilanteeseen tägi nimellä valmisjulkaisu
 * Tee edelliseen commitiin tägi nimellä huonolaatu
-* Committaa ja pushaa muutoksesi sekä tee pull request. Ensimmäinen PR hyväksytään repoon muutokseksi :)  
 
-##6 Git
+Huom. Tagit eivät mene automaattisesti etärepositorioihin. Pushaa koodisi githubiin siten, että myös tagit siirtyvät mukana. Katso ohje [täältä](http://git-scm.com/book/en/Git-Basics-Tagging#Sharing-Tags)
 
-##7 Git
+* Pushaa muutoksesi sekä tee pull request. Ensimmäinen PR hyväksytään repoon muutokseksi :) 
+
+##6 Git monta etärepositoriota 
+
+##7 Git 
 
 ##8 Git
 
