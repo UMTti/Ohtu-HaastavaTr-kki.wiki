@@ -143,7 +143,7 @@ Tee tehtävän 5 HackerNews -repoon uusi branchi ja siirry siihen.
 * Cherry-pick auttaa, cherry-pickaa siis commit joka sisälsi refaktorointimuutoksen. 
 * Jos tuli konflikti, ratkaise se. Tarkista vielä, että cherry-pickisi toi ainoastaan refaktorointimuutoksen takaisin. 
 
-* Tee Pull Request refaktorointimuutoksesta. Kaikki repoon liian paljon konflikteja aiheuttamattomat, aikaisemmin tekemättömät refaktoroinnit hyväksytään. 
+Tee Pull Request refaktorointimuutoksesta. Kaikki repoon liian paljon konflikteja aiheuttamattomat, aikaisemmin tekemättömät refaktoroinnit hyväksytään. 
 
 ##8 Gitin sisäinen toiminta 
 
