@@ -97,7 +97,7 @@ Huom. Tagit eivät mene automaattisesti etärepositorioihin. Pushaa koodisi gith
 
 * Pushaa muutoksesi sekä tee pull request. Ensimmäinen PR hyväksytään repoon muutokseksi :) 
 
-## 6. git: monta etärepositorioa
+## 6. Git: monta etärepositorioa
 
 Tehtävässä oletetaan, että sinulla on 2 repositoria GitHub:issa. Käytetään niistä nimiä A ja B
 
@@ -126,6 +126,8 @@ jatketaan edellistä
 * pushaa lokaalin repositorion sisältö sekä originiin että B:hen
 
 ##7 Git cherrypick 
+
+* Lue http://git-scm.com/docs/git-cherry-pick
 
 ##8 Gitin sisäinen toiminta 
 
