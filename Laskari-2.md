@@ -125,7 +125,7 @@ jatketaan edellistä
   * nyt sait siirrettyä sopivan osan toisen etärepositorion tavarasta lokaaliin repositorioon!
 * pushaa lokaalin repositorion sisältö sekä originiin että B:hen
 
-##7 Git cherrypick & Netbeans Refactor 
+##7 Git cherrypick & NetBeans Refactor 
 ## Esitietovaatimukset: osaat käyttää git log -komentoa 
 
 * Lue http://git-scm.com/docs/git-cherry-pick
