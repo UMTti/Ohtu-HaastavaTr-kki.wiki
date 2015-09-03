@@ -24,7 +24,26 @@ Repositorion [https://github.com/mluukkai/ohtu2015/](https://github.com/mluukkai
 Kauppa kauppa = new Kauppa(Varasto.getInstance(), Pankki.getInstance(), Viitegeneraattori.getInstance() );
 ```
 
-##2
+## 2. Ei enää singletoneja verkkokaupassa
+
+* singleton-suunnittelumallia pidetään osittain ongelmallisena, poistammekin edellisestä tehtävästä singletonit
+  * katso esim. [http://blogs.msdn.com/b/scottdensmore/archive/2004/05/25/140827.aspx](http://blogs.msdn.com/b/scottdensmore/archive/2004/05/25/140827.aspx)
+* **poista** kaikista luokista <code>getInstance</code>-metodit ja staattinen <code>instance</code>-muuttuja
+  * joudut muuttamaan luokilla olevat private-konstruktorit julkisiksi
+* poista rajapintojen ja dependency injektionin avulla edellisen tehtävän jäljiltä jääneet riippuvuudet, eli
+  * Varasto --> Kirjanpito
+  * Pankki --> Kirjanpito
+* Muokkaa pääohjelmasi vastaamaan uutta tilannetta, eli suunilleen muotoon:
+
+``` java
+Kirjanpito kirjanpito      = new Kirjanpito();
+Varasto varasto            = new Varasto(kirjanpito);
+Pankki pankki              = new Pankki(kirjanpito);
+Viitegeneraattori viitegen = new Viitegeneraattori();
+Kauppa kauppa              = new Kauppa(varasto, pankki, viitegen);
+```
+
+Kuten huomaamme, alkaa kaupan konfigurointi olla aika vaivalloista...
 
 ##3
 
