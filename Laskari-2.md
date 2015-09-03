@@ -67,7 +67,22 @@ public static void main(String[] args) {
 Kannattanee edetä tehtävässä pienin askelin siirtäen yksi luokka kerrallaan Springin hallinnoinnin alle
 
 
-##4 Git
+## 11. Verkkokauppa siistiksi annotaatioilla
+
+* HUOM: älä tee tätä edellisen tehtävän päälle, tee projektista kopio
+* tai tee se erilliseen branchiin:
+  * lue kohta branches osoitteesta http://www.ralfebert.de/tutorials/git/
+  * tee tälle tehtävälle branch "annotaatiot"
+  * jotta joku muu branch kuin master (eli "pääbranch") saadaan githubiin, tulee push-komennon olla muodossa git push origin <branchin-nimi>
+  * palaamme brancheihin tarkemmin ensi viikon tehtävissä
+
+* muuta edellistä tehtävää siten, että konfigurointi tapahtuu annotaatioiden <code>@Component</code> ja <code>@Autowired</code> avulla
+* huom: 
+  * tehtävää ei välttämättä kannata tehdä yhtenä isona askeleena, saattaa olla viistasta muuttaa luokka kerrallaan xml-konfiguraatiosta annotaatiokonfiguroiduksi
+  * virheilmoitukset eivät ole noviisille selkeimpiä mahdollisa
+  * muista määritellä <code>@Component</code> kaikkiin edellisessä tehtävässä xml:ssä määriteltyihin luokkiin
+  * muista laittaa <code>@Autowired</code> jokaiseen luokkaan, jolla on riippuvuuksia
+
 
 ##5 Git
 
@@ -75,7 +90,7 @@ Kannattanee edetä tehtävässä pienin askelin siirtäen yksi luokka kerrallaan
 
 ##7 Git
 
-##8
+##8 Git
 
 ##9
 
