@@ -125,9 +125,20 @@ jatketaan edellistä
   * nyt sait siirrettyä sopivan osan toisen etärepositorion tavarasta lokaaliin repositorioon!
 * pushaa lokaalin repositorion sisältö sekä originiin että B:hen
 
-##7 Git cherrypick 
+##7 Git cherrypick & Netbeans Refactor 
 
 * Lue http://git-scm.com/docs/git-cherry-pick
+* cherry-pickillä saa siis haettua tiettyjen commitien muutoksia nykyiseen tilanteeseen 
+* Tee tehtävän 5 HackerNews -repoon uusi branchi ja siirry siihen. 
+* Lisää repoon System.out.println("") -rivejä joita ei todellakaan haluta tuotantovalmiiseen softaan lopulta. 
+* Committaa
+* Avaa NetBeansilla luokka https://github.com/hy-ohtu/HackerNewsUutiset/blob/master/src/main/java/com/mycompany/hackernewsuutiset/HTTPClient.java. 
+* Harjoitellaan NB:n metodiksi refaktorointia. Maalaa jokin alue jonka mielestäsi voisi eristää omaan metodiinsa (esimerkiksi if-lause), paina oikealla näppäimellä ja valitse Refactor -> Introduce -> Method. 
+* Committaa
+* Poista kaikki tässä tehtävässä tekemäsi muutokset manuaalisesti. Siis sekä System.out.println -rivit että metodin refaktorointi. 
+* Committaa 
+* Nyt kuitenkin haluaisit refaktoroinnin takaisin koska se oli hyväksi softalle, mutta et halua System.out.println -rivejä. 
+* Cherry-pick auttaa, cherry-pickaa siis commit joka sisälsi refaktorointimuutoksen. 
 
 ##8 Gitin sisäinen toiminta 
 
