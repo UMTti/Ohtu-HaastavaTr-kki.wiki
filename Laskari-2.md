@@ -175,6 +175,10 @@ Sivulta [http://nemo.sonarsource.org](http://nemo.sonarsource.org) löytyy useid
 
 ###Coveralls
 
+Tämä tehtävä vaatii että sinulla on forkattu https://github.com/hy-ohtu/UutisLukija ja sille pystytetty Travis-CI, tee siis edellisen viikon tehtävä 10. 
+
+Nyt konffaamme Uutislukijalle Coveralls -raporttityökalun. Kirjaudu sisään https://coveralls.io/ seuraa coverallsin ohjeita niin, että lopulta Uutislukijan sivusi näyttää [tältä](http://i.imgur.com/TuuPkiO.png?1) mutta hieman tyhjemmältä. 
+
 ##10 Johdantoa lisensseihin
 
 Open Source Initiative on voittoa tuottamaton organisaatio, joka perustettiin vuonna 1998 muinaisen Netscape Communicatorin lähdekoodin julkaisun innoittamana viralliseksi avoimen lähdekoodin asioita ajavaksi organisaatioksi. OSI on aktiivisesti osallistunut avoimen lähdekoodin yhteisön rakennukseen, julkiseen näkyvyyteen sekä koulutukseen. 
