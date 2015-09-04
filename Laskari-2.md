@@ -147,8 +147,9 @@ Tee Pull Request refaktorointimuutoksesta. Kaikki repoon liian paljon konfliktej
 
 ##8 Gitin sisäinen toiminta 
 
-## 9. Sonar
+## 9. Raportointityökalut
 
+###Sonar
 [Sonar](http://www.sonarsource.org/) on ohjelma, joka kokoaa erilaisia koodin laatua mittaavien työkalujen (mm. staattisen analyysin työkalut kuten checkstyle ja testikattavuus kuten cobertura) yhdeksi raportiksi. Sonar tallettaa generoidut raportit tietokantaan, ja näinollen koodin laadun kehitystä on mahdollista seurata projektin edetessä.
 
 Tutkitaan nyt Sonarilla muutaman projektin koodia. **HUOM** Sonar toimii huonosti Mavenin version 2.* kanssa. Varmista komennolla <code>mvn -v</code> että käytössäsi on Mavenista versio 3.*.
