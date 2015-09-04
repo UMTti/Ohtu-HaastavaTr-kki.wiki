@@ -95,7 +95,7 @@ Kannattanee edetä tehtävässä pienin askelin siirtäen yksi luokka kerrallaan
 
 Huom. Tagit eivät mene automaattisesti etärepositorioihin. Pushaa koodisi githubiin siten, että myös tagit siirtyvät mukana. Katso ohje [täältä](http://git-scm.com/book/en/Git-Basics-Tagging#Sharing-Tags)
 
-* Pushaa muutoksesi sekä tee pull request. Ensimmäinen PR hyväksytään repoon muutokseksi :) 
+* Pushaa muutoksesi sekä tee pull request. Ensimmäinen PR hyväksytään repoon muutokseksi
 
 ## 6. Git: monta etärepositorioa
 
