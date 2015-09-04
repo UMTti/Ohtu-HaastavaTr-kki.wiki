@@ -175,11 +175,11 @@ Sivulta [http://nemo.sonarsource.org](http://nemo.sonarsource.org) löytyy useid
 
 ###Coveralls
 
-Coveralls on hieman modernimpi raportointityökalu joka on yhteensopiva Travisin kanssa. 
+[Coveralls](https://coveralls.io/) on hieman modernimpi raportointityökalu joka on yhteensopiva Travisin kanssa. 
 
 Tämä tehtävä vaatii että sinulla on forkattu https://github.com/hy-ohtu/UutisLukija ja sille pystytetty Travis-CI, tee siis edellisen viikon tehtävä 10 jos ei ole. 
 
-Nyt konffaamme Uutislukijalle Coveralls -raporttityökalun. Kirjaudu sisään https://coveralls.io/ github-tunnuksillasi. Seuraa coverallsin ohjeita niin, että lopulta Uutislukijan sivusi näyttää [tältä](http://i.imgur.com/TuuPkiO.png?1) mutta hieman tyhjemmältä. Älä siis jätä sivua "There have been no builds for this repo." -tilaan. 
+Nyt konffaamme Uutislukijalle Coveralls -raporttityökalun. Kirjaudu sisään github-tunnuksillasi. Seuraa coverallsin ohjeita niin, että lopulta Uutislukijan sivusi näyttää [tältä](http://i.imgur.com/TuuPkiO.png?1) mutta hieman tyhjemmältä. Älä siis jätä sivua "There have been no builds for this repo." -tilaan. 
 
 Konfiguroi Uutislukijan README näyttämään coverallsin README -badge, markdown-tägi löytyy edellisen kuvan oikealta laidalta. 
 
