@@ -148,33 +148,7 @@ Tee Pull Request refaktorointimuutoksesta. Kaikki repoon liian paljon konfliktej
 
 ##8 Gitin sisäinen toiminta 
 
-## 9. Raportointityökalut
-
-###Sonar
-[Sonar](http://www.sonarsource.org/) on ohjelma, joka kokoaa erilaisia koodin laatua mittaavien työkalujen (mm. staattisen analyysin työkalut kuten checkstyle ja testikattavuus kuten cobertura) yhdeksi raportiksi. Sonar tallettaa generoidut raportit tietokantaan, ja näinollen koodin laadun kehitystä on mahdollista seurata projektin edetessä.
-
-Tutkitaan nyt Sonarilla muutaman projektin koodia. **HUOM** Sonar toimii huonosti Mavenin version 2.* kanssa. Varmista komennolla <code>mvn -v</code> että käytössäsi on Mavenista versio 3.*.
-
-Käynnistetään ensin Sonar
-* lataa Sonar osoitteesta [http://www.sonarsource.org/downloads/](http://www.sonarsource.org/downloads/)
-* OS X:llä toimii brew install Sonar
-* pura zip-paketti esim. kotihakemistoosi ja mene hakemistoon <code>sonar-3.5/bin/linux-x86-32</code> (tai koneesi tyyppiä vastaavaan hakemistoon)
-* käynnistä Sonar. Linuxissa tämä tapahtuu komennolla <code>./sonar.sh start</code> 
-* Sonarin raportit ovat näkyvissä selaimessa osoitteessa [http://localhost:9000](http://localhost:9000), avaa sivu
-  * *HUOM:* laitoksen koneilla Sonar vaikuttaa käynnistyvän __hitaasti__. Jos niin käy, sammuta Sonar komennolla <code>./sonar.sh stop</code>, uudelleenkäynnistä ja uudelleenlataa sivua... ja Sonar toivonmukaan herää  
-
-Generoidaan raportti muutamalle projektille
-* maven-muotoisille projekteille raportti generoidaan antamalla projektin hakemistossa komento <code>mvn clean test sonar:sonar</code>
-* generoi raportti viikon 2 laskarien verkkokaupalle ja repositiorion [https://github.com/mluukkai/ohtu2015/](https://github.com/mluukkai/ohtu2015/) viikon 3 hakemistostosta löytyvälle KumpulaBiershop olutverkkokaupalle
-  * huomaa, että Sonar pitää olla käynnistettynä raportin generointihetkellä!
-* tutki raportteja
-  * katso erityisesti mitä löytyy kohdan __Tools__ alta
-  * mieti miten korjaisit sonarin raportoimat koodin ongelmat 
-
-Sivulta [http://nemo.sonarsource.org](http://nemo.sonarsource.org) löytyy useiden open source -projektien Sonar-raportteja. 
-* vertaile esim. [Mavenin](http://nemo.sonarqube.org/dashboard/index/99176) raportoitua koodin laatua  [Checkstylen](http://nemo.sonarqube.org/dashboard/index/289131) koodin laatuun
-
-###Coveralls
+## 9. Coveralls
 
 [Coveralls](https://coveralls.io/) on hieman modernimpi raportointityökalu joka on yhteensopiva Travisin kanssa. 
 
