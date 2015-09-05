@@ -140,8 +140,9 @@ Tee tehtävän 5 HackerNews -repoon uusi branchi ja siirry siihen.
 * Poista kaikki tässä tehtävässä tekemäsi muutokset manuaalisesti. Siis sekä System.out.println -rivit että metodin refaktorointi. 
 * Committaa 
 * Nyt kuitenkin haluaisit refaktoroinnin takaisin koska se oli hyväksi softalle, mutta et halua System.out.println -rivejä. 
-* Cherry-pick auttaa, cherry-pickaa siis commit joka sisälsi refaktorointimuutoksen. 
+* Cherry-pick auttaa, cherry-pickaa siis commit joka sisältää refaktorointimuutoksen. 
 * Jos tuli konflikti, ratkaise se. Tarkista vielä, että cherry-pickisi toi ainoastaan refaktorointimuutoksen takaisin. 
+* Cherry-pickaa refaktorointicommit myös masteriin
 
 Tee Pull Request refaktorointimuutoksesta. Kaikki repoon liian paljon konflikteja aiheuttamattomat, aikaisemmin tekemättömät refaktoroinnit hyväksytään. 
 
