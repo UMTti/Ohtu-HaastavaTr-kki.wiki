@@ -4,12 +4,12 @@ Laskari 3
 
 ##2 Uuden käyttäjän rekisteröitymisen testit 
 
-##3
+##3 Spring jälleen kerran
 
-##4
+##4 FileUserDAO
 
-##5
+##5 jotain
 
-##6
+##6 jotain
 
-##7
+##7 jotain 
