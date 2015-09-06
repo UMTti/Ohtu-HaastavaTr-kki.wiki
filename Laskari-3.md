@@ -1,8 +1,8 @@
 Laskari 3 
 
-##1
+##1 EasyB: Kirjautumisen testit 
 
-##2
+##2 Uuden käyttäjän rekisteröitymisen testit 
 
 ##3
 
