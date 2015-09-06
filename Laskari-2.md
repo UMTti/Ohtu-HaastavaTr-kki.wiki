@@ -150,7 +150,7 @@ Tee Pull Request refaktorointimuutoksesta. Kaikki repoon liian paljon konfliktej
 
 Ohjelmistokehittäjän yleissivistykseen kuuluu myös tietää, miten git toimii sisäiseltä rakenteeltaan. Lue https://git-scm.com/book/en/v2/Git-Internals-Git-Objects. 
 
-Git on melko monimutkainen joten emme ota suoraan mallia siitä, vaan koodaamme oman OhtuVersionhallinta -ohjelman. Ohjelmointikieli on vapaa ja speksit ovat: 
+Git on melko monimutkainen joten emme ota suoraan mallia siitä, vaan koodaamme oman yksinkertaisemman  OhtuVersionhallinta -ohjelman. Ohjelmointikieli on vapaa ja speksit ovat: 
 
 * <code>ohtuv init</code> luo .ohtuv -kansion nykyiseen kansioon jos sitä ei ole 
 * <code>ohtuv save tiedostonnimi</code> tallentaa tiedostosta kopion .ohtuv -kansioon. Tiedostolle annetaan nimeksi timestamp tyyliin "6.9.2015.15:34". Jos nykyisessä hakemistossa ei ole .ohtuv -kansiota, ohjelma kertoo että ei olla ohtuv-repositoriossa eikä tallenna mitään. Vapaavalintaisena lisätehtävänä voit koodata haun jossa haetaan ylähakemistoista .ohtuv -kansiota ja tallennetaan tiedosto jos löytyy. Esimerkiksi git toimii niin.  
