@@ -1,3 +1,5 @@
+###Samoja tehtäviä kuin peruslaskareissa ovat tehtävät 1-4!
+
 ## 1. Riippuvuuksien injektointi: Verkkokauppa
 
 ##Esitietovaatimukset: Verkkokauppa-sarjassa ei esitietovaatimuksia
