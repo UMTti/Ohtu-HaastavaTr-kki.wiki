@@ -4,9 +4,9 @@ Laskari 3
 
 ##2 Uuden käyttäjän rekisteröitymisen testit 
 
-##3 Spring jälleen kerran
+##3 Spring jälleen kerran & FileUserDAO
 
-##4 FileUserDAO
+##4 Spark 
 
 ##5 Spark 
 
