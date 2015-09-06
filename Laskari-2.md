@@ -148,6 +148,8 @@ Tee Pull Request refaktorointimuutoksesta. Kaikki repoon liian paljon konfliktej
 
 ##8 Gitin sisäinen toiminta 
 
+Ohjelmistokehittäjän yleissivistykseen kuuluu myös tietää jotain gitin sisäisestä rakenteesta. Lue https://git-scm.com/book/en/v2/Git-Internals-Git-Objects. 
+
 ## 9. Coveralls
 
 [Coveralls](https://coveralls.io/) on raportointityökalu joka on yhteensopiva Travisin kanssa. 
