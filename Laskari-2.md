@@ -150,7 +150,7 @@ Tee Pull Request refaktorointimuutoksesta. Kaikki repoon liian paljon konfliktej
 
 ## 9. Coveralls
 
-[Coveralls](https://coveralls.io/) on hieman modernimpi raportointityökalu joka on yhteensopiva Travisin kanssa. 
+[Coveralls](https://coveralls.io/) on raportointityökalu joka on yhteensopiva Travisin kanssa. 
 
 Tämä tehtävä vaatii että sinulla on forkattu https://github.com/hy-ohtu/UutisLukija ja sille pystytetty Travis-CI, tee siis edellisen viikon tehtävä 10 jos ei ole. 
 
