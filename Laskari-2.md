@@ -155,6 +155,8 @@ Git on melko monimutkainen joten emme ota suoraan mallia siitä, vaan koodaamme 
 * <code>ohtuv init</code> luo .ohtuv -kansion nykyiseen kansioon jos sitä ei ole 
 * <code>ohtuv save tiedostonnimi</code> tallentaa tiedostosta kopion .ohtuv -kansioon. Tiedostolle annetaan nimeksi timestamp ja tiedostonnimi yhdistettynä tyyliin "6.9.2015.15:34.ekatiedosto". Jos nykyisessä hakemistossa ei ole .ohtuv -kansiota, ohjelma kertoo että ei olla ohtuv-repositoriossa eikä tallenna mitään. Vapaavalintaisena lisätehtävänä voit koodata haun jossa haetaan ylähakemistoista .ohtuv -kansiota ja tallennetaan kopio sinne jos löytyy. Esimerkiksi git toimii niin.  
 
+Tee forkattuun ohtu2015 -repoosi kansio viikko2 ja lisää ohjelmasi koodit sinne.
+
 ## 9. Coveralls
 
 [Coveralls](https://coveralls.io/) on raportointityökalu joka on yhteensopiva Travisin kanssa. 
@@ -177,7 +179,7 @@ Lue http://opensource.org/faq ja http://opensource.org/docs/osd. Määrittele 1 
 
 Sekä vastaa kysymykseen: kun olet löytänyt sopivan lisenssin, mitä teet kun haluat julkaista koodisi sillä? 
 
-Tee forkattuun ohtu2015 -repoosi kansio viikko2 ja lisää tiedosto sinne.
+Lisää tiedosto forkatun ohtu2015 -reposi kansioon viikko2. 
 
 ##11 Lisenssit
 
