@@ -8,4 +8,12 @@ Ainakin Wiremock
 
 ##3-10 (8 pistettä) Webissä toimiva uutislukija ja Continuous deployment pipeline
 
-Tehtävänä on tehdä [uutislukijasta](https://github.com/hy-ohtu/UutisLukija) webissä toimiva versio. Ohjelma voi näyttää esimerkiksi seuraavalta https://spark-testi.herokuapp.com/
+Tehtävänä on toteuttaa [Spark-sovelluskehysen](http://sparkjava.com/) avulla [uutislukijasta](https://github.com/hy-ohtu/UutisLukija) webissä toimiva versio. Ohjelma voi näyttää esimerkiksi seuraavalta https://spark-testi.herokuapp.com/
+
+Ei haittaa vaikka et olisi tehnyt elämäsi aikana vielä yhtään web-sovellusta, Spark on hyvin yksinkertainen ja itse ohjelma ei vaadi kovin montaa riviä koodia.
+
+Ohjelmoinnin sijaan pääpaino tehtävässä on konfiguroinnilla. Tehtävässä tulee toteuttaa continuous deployment pipelinen, jonka avulla jokainen testit läpäisevä githubiin pushattu versio deployataan automaattisesti [herokuun](https://dashboard.heroku.com/)
+
+Testauksen tulisi olla kattavaa, rivikattavuudeltaan mielellään vähintään 90%. Ohjelman testiraportin pitää olla nähtävissä Coverallsissa. Travis- ja Coveralls-badget tulee olla näkyvillä projektin repositorion readmessa. Readmesta tulee myös löytyä linkki ohjelman herokuun deployattuun versioon.
+
+Palauta tehtävä laittamalla linkki palautelomakkeen kommenttiosaan linkki ohjelman repositoiroon. 
