@@ -16,4 +16,4 @@ Ohjelmoinnin sijaan pääpaino tehtävässä on konfiguroinnilla. Tehtävässä 
 
 Automatisoidun testauksen tulee olla kattavaa, rivikattavuudeltaan mielellään vähintään 90%. Pelkkä automatisoitu yksikkötestaaminen ei riitä, ohjelmaa tulee testata myös selaimen tasolla. Ohjelman testiraportin pitää olla nähtävissä Coverallsissa. Travis- ja Coveralls-badget tulee olla näkyvillä projektin repositorion readmessa. Readmesta tulee myös löytyä linkki ohjelman herokuun deployattuun versioon.
 
-Palauta tehtävä laittamalla linkki palautelomakkeen kommenttiosaan linkki ohjelman repositoiroon. 
+Palauta tehtävä laittamalla palautelomakkeen kommenttiosaan linkki ohjelman repositoiroon. 
