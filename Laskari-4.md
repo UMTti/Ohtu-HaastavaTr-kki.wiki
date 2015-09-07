@@ -14,6 +14,6 @@ Ei haittaa vaikka et olisi tehnyt elämäsi aikana vielä yhtään web-sovellust
 
 Ohjelmoinnin sijaan pääpaino tehtävässä on konfiguroinnilla. Tehtävässä tulee toteuttaa _continuous deployment pipeline_, jonka avulla jokainen testit läpäisevä githubiin pushattu versio deployataan automaattisesti [herokuun](https://dashboard.heroku.com/)
 
-Testauksen tulisi olla kattavaa, rivikattavuudeltaan mielellään vähintään 90%. Ohjelman testiraportin pitää olla nähtävissä Coverallsissa. Travis- ja Coveralls-badget tulee olla näkyvillä projektin repositorion readmessa. Readmesta tulee myös löytyä linkki ohjelman herokuun deployattuun versioon.
+Automatisoidun testauksen tulee olla kattavaa, rivikattavuudeltaan mielellään vähintään 90%. Pelkkä automatisoitu yksikkötestaaminen ei riitä, ohjelmaa tulee testata myös käyttäjän tasolla. Ohjelman testiraportin pitää olla nähtävissä Coverallsissa. Travis- ja Coveralls-badget tulee olla näkyvillä projektin repositorion readmessa. Readmesta tulee myös löytyä linkki ohjelman herokuun deployattuun versioon.
 
 Palauta tehtävä laittamalla linkki palautelomakkeen kommenttiosaan linkki ohjelman repositoiroon. 
