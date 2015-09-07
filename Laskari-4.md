@@ -6,18 +6,4 @@ Ainakin Wiremock
 
 ##2
 
-##3
-
-##4
-
-##5
-
-##6
-
-##7
-
-##8
-
-##9
-
-##10
+##3-10 (8 pistettä) Webissä toimiva uutislukija ja Continuous deployment pipeline
