@@ -1,5 +1,3 @@
-Laskari 3 
-
 ## 1. EasyB: Kirjautumisen testit
 
 Lue seuraava [https://github.com/mluukkai/ohtu2015/blob/master/web/easyb.md](https://github.com/mluukkai/ohtu2015/blob/master/web/easyb.md)
