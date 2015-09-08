@@ -6,10 +6,10 @@ Laskari 3
 
 ##3 Spring jälleen kerran & FileUserDAO
 
-##4 Spark 
+##4 Mockitus
 
-##5 Spark 
+##5 Mockitus
 
-##6 Spark
+##6 Mockitus
 
-##7 Spark
+##7 Wiremockitus
