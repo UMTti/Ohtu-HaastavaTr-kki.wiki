@@ -295,3 +295,5 @@ Mock-oliot saattoivat tuntua hieman monimutkaisilta edellisisssä tehtävissä. 
 
 
 ##7 Wiremockitus
+
+Wiremock on työkalu nettiä käyttävien softakomponenttien mockitukseen. Tässä tehtävässä testaamme ja  mockitamme [Hacker News Uutisten](https://github.com/hy-ohtu/HackerNewsUutiset) niin, ettei testaus tarvitse enää nettiyhteyttä. 
