@@ -2,9 +2,9 @@ Laskari 4
 
 Ainakin Wiremock 
 
-##1
+##1 Gradle
 
-##2
+##2 Gradle 
 
 ##3-10 (8 pistettä) Webissä toimiva uutislukija ja Continuous deployment pipeline
 
