@@ -1,8 +1,8 @@
 Laskari 4 
 
-Ainakin Wiremock 
-
 ##1 Gradle
+
+[Gradle](https://gradle.org/) on mavenille vaihtoehtoinen buildiautomaatiosysteemi. 
 
 ##2 Gradle 
 
