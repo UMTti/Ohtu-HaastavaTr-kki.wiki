@@ -2,7 +2,7 @@ Laskari 4
 
 ##1 Gradle
 
-[Gradle](https://gradle.org/) on mavenille vaihtoehtoinen buildiautomaatiosysteemi. Muutetaan [Päivän Uutiset](https://github.com/hy-ohtu/PaivanUutiset) -rajapinnan repo käyttämään Gradlea. 
+[Gradle](https://gradle.org/) on mavenille vaihtoehtoinen buildiautomaatiosysteemi. Muutetaan [Päivän Uutiset](https://github.com/hy-ohtu/PaivanUutiset) -rajapinnan repo käyttämään Gradlea. Käytä apuna Gradlen [Java-ohjetta](https://docs.gradle.org/current/userguide/tutorial_java_projects.html) .
 
 ##2 Gradle 
 
