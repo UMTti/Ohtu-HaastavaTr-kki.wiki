@@ -299,6 +299,6 @@ Mock-oliot saattoivat tuntua hieman monimutkaisilta edellisisssä tehtävissä. 
 [Wiremock](http://wiremock.org/) on työkalu nettiä käyttävien softakomponenttien mockitukseen. Tässä tehtävässä testaamme ja  mockitamme [Hacker News Uutiset](https://github.com/hy-ohtu/HackerNewsUutiset) niin, ettei testaus tarvitse enää nettiyhteyttä. 
 
 * Forkkaa repo jos et ole jo aiemmilla viikoilla forkannut 
-* Kirjoita Hacker News Uutisille JUnit-testit niin että testikattavuus on mahdollisimman lähellä 100% 
+* Kirjoita Hacker News Uutisille JUnit-testit niin että testikattavuus on mahdollisimman lähellä 100%. Muuta tarvittaessa koodia paremmin testattavaksi. 
 * Wiremockita ja testaa että testit toimivat kun laitat nettiyhteyden pois päältä
 * Huom. älä yritä lisätä get-stubille "Accept" -headeria!
