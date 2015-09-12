@@ -301,3 +301,4 @@ Mock-oliot saattoivat tuntua hieman monimutkaisilta edellisisssä tehtävissä. 
 * Forkkaa repo jos et ole jo aiemmilla viikoilla forkannut 
 * Kirjoita Hacker News Uutisille JUnit-testit niin että testikattavuus on mahdollisimman lähellä 100% 
 * Wiremockita ja testaa että testit toimivat kun laitat nettiyhteyden pois päältä
+* Huom. älä yritä lisätä get-stubille "Accept" -headeria!
