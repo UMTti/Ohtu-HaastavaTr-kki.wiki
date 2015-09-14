@@ -2,6 +2,8 @@ Laskari 5
 
 ## mikropalveluarkkitehtuuri (voi tulla myös vkolle 6)
 
+*huom* lisää url josta näkee prosessi-id:n etc
+
 * jotain selitystä mistä kyse + lue joku selitus
 * kloonaa repo, jossa sovelluksen ensimmäinen palvelu Personel
   * periaatteita, mm http get ja post, token-autentikointi, mongo
