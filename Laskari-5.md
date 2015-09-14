@@ -2,7 +2,9 @@ Laskari 5
 
 ## mikropalveluarkkitehtuuri (voi tulla myös vkolle 6)
 
-*huom* lisää url josta näkee prosessi-id:n etc
+*huom* 
+* lisää url josta näkee prosessi-id:n etc
+* run.sh
 
 * jotain selitystä mistä kyse + lue joku selitus
 * kloonaa repo, jossa sovelluksen ensimmäinen palvelu Personel
