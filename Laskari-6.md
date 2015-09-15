@@ -38,10 +38,20 @@ Sovellus käyttää siis [tokeneihin perustuvaa autentikaatiota](https://scotch.
 Käynnistä sovellus. Käynnistyksen helpottamista varten projektin juuressa on skripti run_person.sh joka suorittaa pari tuttua maven-komentoa. Sovellus käynnistyy porttiin 4567
 
 Kokeile eri urleja selaimella, [curlilla](http://curl.haxx.se/) ja postmanilla [https://www.getpostman.com/] Selain on lähes käyttökelvoton apien testailemiseen. Ehkä tarkoitukseen paras työkalu on postman. Tee seuraavat:
-* luo käyttäjä
+* luo käyttäjä, pyynnön mukana menevän jsonin oletetaan olevan muotoa
+
+<pre>
+{
+    "name": "pihla",
+    "username": "pihla",
+    "password": "salainen",
+    "address": "mannerheimintie"
+}
+</pre>
 * kirjaudu järjestelmään
 * kokeile listata käyttäjät ilman auth tokenia
 * listaa käyttäjät siten että auth token on määritelty
+* tee koodiin _esifiltteri_, jonka avulla jokaisesta pyynnöstä tulostuu _metodi, headerit ja body_ eli pyyntöön liittyvä data
 
 Pidä koko ajan myös silmällä mitä konsolissa tapahtuu. **HUOM** jos/kun teet muutoksia koodiin, palvelu täytyy uudelleenkäynnistää, jotta muutokset saadaan voimaan.
 
