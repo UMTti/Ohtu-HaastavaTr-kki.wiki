@@ -51,7 +51,31 @@ Kokeile eri urleja selaimella, [curlilla](http://curl.haxx.se/) ja postmanilla [
 * kirjaudu järjestelmään
 * kokeile listata käyttäjät ilman auth tokenia
 * listaa käyttäjät siten että auth token on määritelty
-* tee koodiin _esifiltteri_, jonka avulla jokaisesta pyynnöstä tulostuu _metodi, headerit ja body_ eli pyyntöön liittyvä data
+* tee koodiin _esifiltteri_, jonka avulla jokaisesta pyynnöstä tulostuu alla olevan esimerkin tapaan _metodi, headerit ja body_ eli pyyntöön liittyvä data
+
+<pre>
+---------------------
+POST
+Accept = */*
+Accept-Encoding = gzip, deflate
+Accept-Language = en-US,en;q=0.8,fi;q=0.6
+Authorization = 39defbca-f5d3-472b-b2d9-c87d8c36c2ad
+CSP = active
+Cache-Control = no-cache
+Connection = keep-alive
+Content-Length = 110
+Content-Type = text/plain;charset=UTF-8
+Host = localhost:4567
+Origin = chrome-extension://fhbjgbiflinjbdggehcddcbncdddomop
+Postman-Token = 25767dce-6cd2-50d8-eac0-74bd17cbdb58
+User-Agent = Mozilla/5.0 (Macintosh; Intel Mac OS X 10_8_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/43.0.2357.132 Safari/537.36
+{
+    "name": "pihla",
+    "username": "pihla",
+    "password": "salainen",
+    "address": "mannerheimintie"
+}
+</pre>
 
 Pidä koko ajan myös silmällä mitä konsolissa tapahtuu. **HUOM** jos/kun teet muutoksia koodiin, palvelu täytyy uudelleenkäynnistää, jotta muutokset saadaan voimaan.
 
