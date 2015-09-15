@@ -27,8 +27,11 @@ Person-palvelu on toteutettu meille jo tutulla [Spark](http://sparkjava.com/)-fr
 * _GET /ping_ palauttaa tietoja palvelusta
 * _GET persons_ palauttaa kaikki järjestelmään rekisteröityneet käyttäjät. Ennen routen suorittamista suoritetaan kuitenkin _before_-filtteri joka tarkastaa että käyttäjä on tunnistautunut 
   * tunnistautuminen tapahtuu pyynnön mukana lähetettävän Authorization-[headerin](http://code.tutsplus.com/tutorials/http-headers-for-dummies--net-8039) sisältönä lähetetyn _tokenin_ eli satunnaisen merkkijonon avulla 
-  * jos auth-tokenia ei ole, palauttaa, palautetaan käyttäjälle statuskoodi 401 ja asianmukainen virheilmoitus.
-
+  * jos autentikaatiotoken ei ole, palauttaa, palautetaan käyttäjälle statuskoodi 401 ja asianmukainen virheilmoitus.
+* _POST /persons_ luo pyynnön mukana lähetettävän jsonin perusteella uuden käyttäjän
+  * jos käyttäjäolion luominen jostain syystä epäonnistuu, palautetaan statuskoodi 400 ja virheilmoitus
+* _POST /session_ saa parametriksi jsonin jossa on käyttäjätunnus ja salasana. Jos samat löytyvät tietokannasta, luodaan, ja palautetaan _autentikaatiotoken_, jonka avulla asiakas voi jatkossa suorittaa autentikaatiota vaativia toimenpiteitä (kuten GET /persons)
+* HTTP:llä kommunikoitaessa on hyvä määritellä vastausten muoto. Tämä tapahtuu asettamalla vastaukseen _Content-Type_-headeri. Headerin asettaminen tapahtuu _after_-filtterissä joka suoritetaan jokaisen routen suorittamisen jälkeen.
 
 Token auth
 
