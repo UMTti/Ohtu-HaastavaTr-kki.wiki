@@ -79,23 +79,29 @@ User-Agent = Mozilla/5.0 (Macintosh; Intel Mac OS X 10_8_5) AppleWebKit/537.36 (
 
 Pidä koko ajan myös silmällä mitä konsolissa tapahtuu. **HUOM** jos/kun teet muutoksia koodiin, palvelu täytyy uudelleenkäynnistää, jotta muutokset saadaan voimaan.
 
-## osa 2: client
+### osa 2: client
 
-* TEHTÄVÄ 1: tee sovellus ApiClient, joka
-  * luo uuden käyttäjän 
-  * hakee listan kaikista käyttäjistä
+Kloonaa repositoriossa https://github.com/mluukkai/ApiClient oleva Person-sovellusta käyttävä komentoriviohjelma itsellesi. Ohjelmassa on tällä hetkellä toiminnallisuus valmiina sisäänkirjautumiseen ja kaikkien käyttäjien listaamiseen. **Toteuta ohjelmaan uuden käyttäjän rekisteröinti.**
 
-*huom* 
-* run.sh
+Ohjelma kommunikoi Person-palvelun kanssa käyttäen [Apache HTTPClientin](https://hc.apache.org/httpcomponents-client-ga/) uutta hienoa [fluent-apia](https://hc.apache.org/httpcomponents-client-ga/tutorial/html/fluent.html) 
 
-* jotain selitystä mistä kyse + lue joku selitus
-* kloonaa repo, jossa sovelluksen ensimmäinen palvelu Personel
-  * periaatteita, mm http get ja post, token-autentikointi, mongo
-* TEHTÄVÄ 1: tee sovellus ApiClient, joka
-  * luo uuden käyttäjän 
-  * hakee listan kaikista käyttäjistä
-* TEHTÄVÄ 2: tee josn-apin tarjoava Warehouse-palvelu, joka autentikoi käyttäjät Personel-palvelun avulla
+Huomaa, että projektin juuressa on jälleen ohjelman suoritusta helpottava skripti.
+
+### osa 3: kirjaston eriytys
+
+### osa 4: Product-palvelu
+
+tee josn-apin tarjoava palvelu, joka autentikoi käyttäjät Personel-palvelun avulla
   * tuotteiden lista avoin kaikille, lisäys autentikoitu operaatio
   * tokenin validius kysytään aina
-* TEHTÄVÄ 3: optimoi siten että palvelut voivat validoida tokenin itse
-* TEHTÄVÄ 4: palvelu x
+
+### osa 5: refactor moar
+
+### osa 6: conf-palvelu
+
+### osa 7: parempi tokeni
+
+optimoi siten että palvelut voivat validoida tokenin itse
+
+### osa 7: integraatiotesti
+
