@@ -17,7 +17,7 @@ Hieman yksinkertaistaen, kun mennään normaalisti katsomaan web-sivun sisältö
 
 Myös POST-pyyntö kohdistuu tiettyyn url:iin. Pyynnön mukana lähtee viesti eli _body_, joka voi sisältää jollakin tavoin enkoodattua tietoa. Selain lähettää websivuilla olevien formien tiedot HTTP POST:illa. Lisää HTTP:n pyyntötyypeistä esim. osoitteessa [http://www.w3schools.com/tags/ref_httpmethods.asp](http://www.w3schools.com/tags/ref_httpmethods.asp) 
 
-### osa 1
+### osa 1: warmup ja workflow
 
 Kloonaa Person-palvelun sisältämä repositorio https://github.com/mluukkai/PersonService 
 
@@ -33,21 +33,25 @@ Person-palvelu on toteutettu meille jo tutulla [Spark](http://sparkjava.com/)-fr
 * _POST /session_ saa parametriksi jsonin jossa on käyttäjätunnus ja salasana. Jos samat löytyvät tietokannasta, luodaan, ja palautetaan _autentikaatiotoken_, jonka avulla asiakas voi jatkossa suorittaa autentikaatiota vaativia toimenpiteitä (kuten GET /persons)
 * HTTP:llä kommunikoitaessa on hyvä määritellä vastausten muoto. Tämä tapahtuu asettamalla vastaukseen _Content-Type_-headeri. Headerin asettaminen tapahtuu _after_-filtterissä joka suoritetaan jokaisen routen suorittamisen jälkeen.
 
-Sovellus käyttää siis [tokeneihin perustuvaa autentikaatiota](https://scotch.io/tutorials/the-ins-and-outs-of-token-based-authentication) jossa periaatteena on se, että operaatiot, jotka eivät ole kaikille sallittuja on suojattu siten, että pyyntöihin on lisättävä mukaan validi autentikaatiotoken. Token välitetään pyynnön Authorize-headerin arvona. Tokenin saa haltuunsa kirjautumalla, eli sovelluksessamme lähettämällä käyttäjätunnuksen ja salasanan POST-pyynnöllä osoitteeseen '/sessions'. Tokenautentikaatio on nimenomaan se tapa, millä REST-apien kanssa tapahtuva kommunikaatio tapahtuu. Sovelluksessamme toteutus on suoraviivainen ja noudattaa melkien [OAuth 2.0](https://en.wikipedia.org/wiki/OAuth)-standardin [Resource Owner Password Credentials Grant](http://tools.ietf.org/html/rfc6749#section-4.3)-flowta.
+Sovellus käyttää siis [tokeneihin perustuvaa autentikaatiota](https://scotch.io/tutorials/the-ins-and-outs-of-token-based-authentication) jossa periaatteena on se, että operaatiot, jotka eivät ole kaikille sallittuja on suojattu siten, että pyyntöihin on lisättävä mukaan validi autentikaatiotoken. Token välitetään pyynnön Authorize-headerin arvona. Tokenin saa haltuunsa kirjautumalla, eli sovelluksessamme lähettämällä käyttäjätunnuksen ja salasanan POST-pyynnöllä osoitteeseen '/sessions'. Tokenautentikaatio on nimenomaan se tapa, millä REST-apien kanssa tapahtuva kommunikaatio tapahtuu. Sovelluksessamme toteutus on suoraviivainen ja noudattaa melkien [OAuth 2.0](https://en.wikipedia.org/wiki/OAuth)-standardin [Resource Owner Password Credentials Grant](http://tools.ietf.org/html/rfc6749#section-4.3)-flowta. Person-palvelu tallettaa generoidut validit tokenit muistiin, eli token säilyy niin kauan validina kuin palvelu on päällä, uudelleenkäynnistyksen jälkeen vanhat tokenit eivät ole enää voimassa.
 
 Käynnistä sovellus. Käynnistyksen helpottamista varten projektin juuressa on skripti run_person.sh joka suorittaa pari tuttua maven-komentoa. Sovellus käynnistyy porttiin 4567
 
+Kokeile eri urleja selaimella, [curlilla](http://curl.haxx.se/) ja postmanilla [https://www.getpostman.com/] Selain on lähes käyttökelvoton apien testailemiseen. Ehkä tarkoitukseen paras työkalu on postman. Tee seuraavat:
+* luo käyttäjä
+* kirjaudu järjestelmään
+* kokeile listata käyttäjät ilman auth tokenia
+* listaa käyttäjät siten että auth token on määritelty
 
-https://www.getpostman.com/
+Pidä koko ajan myös silmällä mitä konsolissa tapahtuu. **HUOM** jos/kun teet muutoksia koodiin, palvelu täytyy uudelleenkäynnistää, jotta muutokset saadaan voimaan.
 
-## osa 2
+## osa 2: client
 
 * TEHTÄVÄ 1: tee sovellus ApiClient, joka
   * luo uuden käyttäjän 
   * hakee listan kaikista käyttäjistä
 
 *huom* 
-* lisää url josta näkee prosessi-id:n etc
 * run.sh
 
 * jotain selitystä mistä kyse + lue joku selitus
