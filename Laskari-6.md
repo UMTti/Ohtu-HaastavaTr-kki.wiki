@@ -13,9 +13,24 @@ Emme mene nyt sen tarkemmin siihen mitä kaikkea termi REST pitää sisällään
 * jos apikutsu ei muuta palvelun tilaa, se tehdään HTTP:n pyyntötyypillä GET
 * jos apikutsu muuttaa palvelun tilaa, esim. luo palveluun uuden resurssin, tehdään se HTTP:n pyyntötyypillä POST
 
-Hieman yksinkertaistaen, kun mennään normaalisti katsomaan web-sivun sisältöä, tehdään GET-pyyntö johonkin urliin. Esim HTTP GET osoitteeseen https://ohtustats-s2015.herokuapp.com/submissions/public.json näyttää kurssin tehtävien palautukset json-muodossa. Selaimen linkkien klikkaus aiheuttaa GET-pyynnön. Myös POST-pyyntö kohdistuu tiettyyn url:iin. Pyynnön mukana lähtee viesti eli _body_, joka voi sisältää jollakin tavoin enkoodattua tietoa. Selain lähettää websivuilla olevien formien tiedot HTTP POST:illa. Lisää HTTP:n pyyntötyypeistä esim. osoitteessa [http://www.w3schools.com/tags/ref_httpmethods.asp](http://www.w3schools.com/tags/ref_httpmethods.asp)
+Hieman yksinkertaistaen, kun mennään normaalisti katsomaan web-sivun sisältöä, tehdään GET-pyyntö johonkin urliin. Esim HTTP GET osoitteeseen https://ohtustats-s2015.herokuapp.com/submissions/public.json näyttää kurssin tehtävien palautukset json-muodossa. Selaimen linkkien klikkaus aiheuttaa GET-pyynnön. Pyynnön vastauksena siis lähetetään yleensä jotain dataa, eli html-koodi selaimelle näytettäväksi tai json-muotoista "raakadataa". Palautettua dataa sanotaan pyynnön vastauksen (response) _body_ksi. Bodyn mukana lähetetään myös pyynnön [statuskoodi](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes). Tuttuja statuskoodeja ovat 200, eli onnistunut pyyntä ja 404 eli document not found.
+
+Myös POST-pyyntö kohdistuu tiettyyn url:iin. Pyynnön mukana lähtee viesti eli _body_, joka voi sisältää jollakin tavoin enkoodattua tietoa. Selain lähettää websivuilla olevien formien tiedot HTTP POST:illa. Lisää HTTP:n pyyntötyypeistä esim. osoitteessa [http://www.w3schools.com/tags/ref_httpmethods.asp](http://www.w3schools.com/tags/ref_httpmethods.asp) 
 
 ### osa 1
+
+Kloonaa Person-palvelun sisältämä repositorio https://github.com/mluukkai/PersonService 
+
+Palvelumme persistoivat oliot [MongoDB](https://www.mongodb.org/)-tietokantaan. Mongo on ns. dokumenttitietokanta. Hoidamme olioiden käsittelyn [Morphia](http://mongodb.github.io/morphia/)-kirjaston avulla, ja mongosta tehtävässä ei tarvitse tietää oikeastaan mitään. Jos et halua asentaa Mongoa koneellesi, valitse itsellesi vapaa tietokantainstanssi **TÄÄLTÄ**. 
+
+Person-palvelu on toteutettu meille jo tutulla [Spark](http://sparkjava.com/)-frameworkilla. Palvelu on ekisteröitynyt kuuntelemaan seuraavia urleja eli "routeja":
+* _GET /ping_ palauttaa tietoja palvelusta
+* _GET persons_ palauttaa kaikki järjestelmään rekisteröityneet käyttäjät. Ennen routen suorittamista suoritetaan kuitenkin _before_-filtteri joka tarkastaa että käyttäjä on tunnistautunut 
+  * tunnistautuminen tapahtuu pyynnön mukana lähetettävän Authorization-[headerin](http://code.tutsplus.com/tutorials/http-headers-for-dummies--net-8039) sisältönä lähetetyn _tokenin_ eli satunnaisen merkkijonon avulla 
+  * jos auth-tokenia ei ole, palauttaa, palautetaan käyttäjälle statuskoodi 401 ja asianmukainen virheilmoitus.
+
+
+Token auth
 
 * TEHTÄVÄ 1: tee sovellus ApiClient, joka
   * luo uuden käyttäjän 
