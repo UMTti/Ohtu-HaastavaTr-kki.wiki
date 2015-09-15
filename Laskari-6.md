@@ -35,6 +35,13 @@ Person-palvelu on toteutettu meille jo tutulla [Spark](http://sparkjava.com/)-fr
 
 Sovellus käyttää siis [tokeneihin perustuvaa autentikaatiota](https://scotch.io/tutorials/the-ins-and-outs-of-token-based-authentication) jossa periaatteena on se, että operaatiot, jotka eivät ole kaikille sallittuja on suojattu siten, että pyyntöihin on lisättävä mukaan validi autentikaatiotoken. Token välitetään pyynnön Authorize-headerin arvona. Tokenin saa haltuunsa kirjautumalla, eli sovelluksessamme lähettämällä käyttäjätunnuksen ja salasanan POST-pyynnöllä osoitteeseen '/sessions'. Tokenautentikaatio on nimenomaan se tapa, millä REST-apien kanssa tapahtuva kommunikaatio tapahtuu. Sovelluksessamme toteutus on suoraviivainen ja noudattaa melkien [OAuth 2.0](https://en.wikipedia.org/wiki/OAuth)-standardin [Resource Owner Password Credentials Grant](http://tools.ietf.org/html/rfc6749#section-4.3)-flowta.
 
+Käynnistä sovellus. Käynnistyksen helpottamista varten projektin juuressa on skripti run_person.sh joka suorittaa pari tuttua maven-komentoa. Sovellus käynnistyy porttiin 4567
+
+
+https://www.getpostman.com/
+
+## osa 2
+
 * TEHTÄVÄ 1: tee sovellus ApiClient, joka
   * luo uuden käyttäjän 
   * hakee listan kaikista käyttäjistä
