@@ -33,7 +33,7 @@ Person-palvelu on toteutettu meille jo tutulla [Spark](http://sparkjava.com/)-fr
 * _POST /session_ saa parametriksi jsonin jossa on käyttäjätunnus ja salasana. Jos samat löytyvät tietokannasta, luodaan, ja palautetaan _autentikaatiotoken_, jonka avulla asiakas voi jatkossa suorittaa autentikaatiota vaativia toimenpiteitä (kuten GET /persons)
 * HTTP:llä kommunikoitaessa on hyvä määritellä vastausten muoto. Tämä tapahtuu asettamalla vastaukseen _Content-Type_-headeri. Headerin asettaminen tapahtuu _after_-filtterissä joka suoritetaan jokaisen routen suorittamisen jälkeen.
 
-Token auth
+Sovellus käyttää siis [tokeneihin perustuvaa autentikaatiota](https://scotch.io/tutorials/the-ins-and-outs-of-token-based-authentication) jossa periaatteena on se, että operaatiot, jotka eivät ole kaikille sallittuja on suojattu siten, että pyyntöihin on lisättävä mukaan validi autentikaatiotoken. Token välitetään pyynnön Authorize-headerin arvona. Tokenin saa haltuunsa kirjautumalla, eli sovelluksessamme lähettämällä käyttäjätunnuksen ja salasanan POST-pyynnöllä osoitteeseen '/sessions'. Tokenautentikaatio on nimenomaan se tapa, millä REST-apien kanssa tapahtuva kommunikaatio tapahtuu. Sovelluksessamme toteutus on suoraviivainen ja noudattaa melkien [OAuth 2.0](https://en.wikipedia.org/wiki/OAuth)-standardin [Resource Owner Password Credentials Grant](http://tools.ietf.org/html/rfc6749#section-4.3)-flowta.
 
 * TEHTÄVÄ 1: tee sovellus ApiClient, joka
   * luo uuden käyttäjän 
