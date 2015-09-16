@@ -170,8 +170,12 @@ Voit kovakoodata konfit ConfigurationServiceen, tai lukea ne esim. tiedostosta, 
 
 Edes konfugraatiopalvelimen osoitetta ei saa kovakoodata muihin komponentteihin, vaan ne saavat osoitteen _ympäristömuuttujan_ kautta.
 
-### osa 7: parempi tokeni
+### osa 7: Tokenin itsenäinen validointi 
 
-optimoi siten että palvelut voivat validoida tokenin itse
+Nyt jokainen pyyntö ProductServiceen joka edellyttää tokenin käyttöä pyynnön autentikointiin saa aikaan sen, että ProductServicen on varmistettava tokenin voimassaolo PersonServiceltä. Jos sovelluksessa olevien palveluiden määrä kasvaisi suureksi, olisi se vaara, että tokenien validointi aiheuttaisi suorituskyvyn pullonkaulan. 
+
+Muuta autentikoinnin toteutusta siten, jokaisen palvelun on itse mahdollista varmistaa onko autentikaatiotokeni voimassa. Tämä onnistuu esim. liittämällä tokeniin tieto sen voimassaoloajasta. Kun näin tehdään, tokenia ei kuitenkaan voi lähettää sellaisenaan, muutenhan asiakasohjelma voisi väärentää voimassaoloajan. Token, tai ainakin sen voimassaoloaika on siis salattava siten, että ainoastaan palvelimet voivat purkaa salauksen.
+
+Voit toteuttaa tokenin salaamisen esim. [Jasypt](http://www.jasypt.org/)-kirjaston avulla. Älä kovakoodaa salausavainta palveluiden koodiin vaan välitä se esim. ympäristömuuttujan avulla.
 
 ### osa 8: integraatiotesti
