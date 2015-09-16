@@ -129,8 +129,10 @@ Huomaat että erityisesti HTTP-pyyntöjä tekevässä koodissa on paljon toistei
 // create the object that encapsulates communication with api endpoints
 Http http = new Http();
 
+// the libraty object has methods to get the urls used in app
+String personService = http.endpointForPersons();
+
 // use the method get (or post) to make the request
-// the libraty object has also method to get the urls used in app
 ApiResponse response = http.get(http.endpointFor().persons());
   
 // the response object has easy accessors for status and the returned message body              
@@ -147,8 +149,29 @@ Muuta clientiä ja Product-palvelua siten että ne käyttävät uutta kirjastoa.
 
 ### osa 6: konfiguraatiopalvelu
 
+Palveluiden ja asiakkaan, tai kirjaston koodissa on kovakoodattuna urleja, palvelun oma porttinumero ja tietokantakonfiguraatioita. Toteuta esillinen palvelu, ConfigurationService, jota käyttäen kaikki muut ohjelman komponentit saavat kaikki konfiguraatiotietonsa. Konfuguraatiopalvelin palauttaa ohjelmiston konfiguraatiot jsonina esim. seuraavaan tapaan:
+
+<pre>
+{
+  endpoint: {
+    persons: "http://localhost:4567/persons",
+    products: "http://localhost:4568/products",
+    session: "http://localhost:4567/session",
+    token: "http://localhost:4567/tokens"
+  },
+  mongoUrl: "mongodb://ohtu:ohtu@ds055842.mongolab.com:55842/kanta1",
+  mongoDb: "kanta1",
+  productsPort: 4568,
+  personsPort: 4567
+}
+</pre>
+
+Voit kovakoodata konfit ConfigurationServiceen, tai lukea ne esim. tiedostosta, tai tietokannasta.
+
+Edes konfugraatiopalvelimen osoitetta ei saa kovakoodata muihin komponentteihin, vaan ne saavat osoitteen _ympäristömuuttujan_ kautta.
+
 ### osa 7: parempi tokeni
 
 optimoi siten että palvelut voivat validoida tokenin itse
 
-### osa 7: integraatiotesti
+### osa 8: integraatiotesti
