@@ -89,13 +89,44 @@ Huomaa, että projektin juuressa on jälleen ohjelman suoritusta helpottava skri
 
 ### osa 3: kirjaston eriytys
 
+Molemmissa projekteissa, ApiClient ja PersonService on copypastettuna suuri määrä samoja luokkia. Eriytä yhteiset luokat projektiiksi nimeltään esim. _DomainLib_ jonka liität ApiClientin ja PersonServicen riippuvuudeksi.
+
 ### osa 4: Product-palvelu
 
-tee josn-apin tarjoava palvelu, joka autentikoi käyttäjät Personel-palvelun avulla
-  * tuotteiden lista avoin kaikille, lisäys autentikoitu operaatio
-  * tokenin validius kysytään aina
+Ohjelmistomme on osa verkkokauppaa (Amazon on kuuluisa ja varhainen esimerkki [mikroarkkitehtuurin soveltamisesta](http://queue.acm.org/detail.cfm?id=1142065)). Tee nyt palvelu joka vastaa myytävien tuotteiden listauksesta, anna palvelulle nimi ProductService. Palvelu toimii seuraavasti
 
-### osa 5: refactor moar
+* tuotteet talletetaan MongoDB:hen. Käytetään samaa tietokantaa mitä PersonService käyttää. Todellisuudessa kaikilla mikropalveluilla on todennäköisesti oma kanta.
+* _GET /ping_ palauttaa tietoja palvelusta (copypaste PersonServicestä)
+* _GET /products_ palauttaa kaikkien tuotteiden listan
+* _POST /product_ tallettaa uuden tuoteen
+  * luotava tuote lähetetään viestin bodynä seuraavassa json-muodossa
+<pre>
+{
+    "name": "Kevytmaito",
+    "producer": "Valio",
+    "price": 3,
+    "inStock": 240
+}
+</pre>
+  * tuotteen luominen onnistuu vain jos pyynnön Authorization-headerissa on validi authorization token
+* palvelu varmistaa authorization tokenien validiuden kysymällä asiasta PersonServiceltä
+* tarvitset siis person serviceen uuden routen joka mahdollistaa tokenin validiuden tarkastuksen, se voi olla esim muotoa GET '/tokens/:token_value' ja antaa vastauksen muodossa 
+
+<pre>
+{
+    "token": "tokenvaluehere",
+    "valid": true
+}
+</pre>
+
+Laajenna ApiClientiä siten että voit käyttä sen avulla uutta palvelua. Muista testauksen yhteydessä postman ja debugtulosteiden tekeminen konsoliin 
+
+### osa 5: cleaner code
+
+Huomaat että erityisesti HTTP-pyyntöjä tekevässä koodissa on paljon toisteisuutta, ja sama toisteisuus on levinnyt useaan projektiin
+
+<pre>
+</pre>
 
 ### osa 6: conf-palvelu
 
@@ -104,4 +135,3 @@ tee josn-apin tarjoava palvelu, joka autentikoi käyttäjät Personel-palvelun a
 optimoi siten että palvelut voivat validoida tokenin itse
 
 ### osa 7: integraatiotesti
-
