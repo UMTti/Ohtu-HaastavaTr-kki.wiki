@@ -176,6 +176,24 @@ Nyt jokainen pyyntö ProductServiceen joka edellyttää tokenin käyttöä pyynn
 
 Muuta autentikoinnin toteutusta siten, jokaisen palvelun on itse mahdollista varmistaa onko autentikaatiotokeni voimassa. Tämä onnistuu esim. liittämällä tokeniin tieto sen voimassaoloajasta. Kun näin tehdään, tokenia ei kuitenkaan voi lähettää sellaisenaan, muutenhan asiakasohjelma voisi väärentää voimassaoloajan. Token, tai ainakin sen voimassaoloaika on siis salattava siten, että ainoastaan palvelimet voivat purkaa salauksen.
 
-Voit toteuttaa tokenin salaamisen esim. [Jasypt](http://www.jasypt.org/)-kirjaston avulla. Älä kovakoodaa salausavainta palveluiden koodiin vaan välitä se esim. ympäristömuuttujan avulla.
+Voit toteuttaa tokenin salaamisen esim. [Jasypt](http://www.jasypt.org/)-kirjaston, metodin StandardPBEStringEncryptor avulla. Älä kovakoodaa salausavainta palveluiden koodiin vaan välitä se esim. ympäristömuuttujan avulla.
 
-### osa 8: integraatiotesti
+### osa 8: testaus
+
+Sovellukselle olisi kannattanut ehkä jo tehdä jonkinlaiset testit. Testejä voitaisiin tehdä monelle tasolle: yksikkötestejä luokille ja metodeille, HTTP API:n kautta suoritettavia testejä yksittäiselle palvelulle tai koko sovelluksen tasolla tapahtuvaa, asiakasohjelman simuloivia toimintaa simuloivia testejä, jotka käyttävät kaikkia palveluita.
+
+Yksikkötestejä kannattaa mirkopalveluihin tehdä ehkä vain siinä tapauksessa jos palvelu sisältää monimutkaista toimintalogiikkaa. Palvelumme ovat triviaaleja, joten yksikkötestaus ei kannata. Yhden palvelun tasolla tapahtuva API:n kautta tapahtuva testaus on usein järkevää, jätämme kuitenkin senkin testaustason tälläkertaa välistä ja keskitymme koko sovelluksen testaamiseen.
+
+Tee testejä varten oma projekti, esim. ApiIntegrationTest, ja toteuta sinne testit samoin kuin kommunikoit ApiClientin ja palveluiden välillä. Emme tee nyt täydellisiä testejä, riittää että testaat esim. seuraavaat:
+* kirjautuminen ei onnistu jos käyttäjää ei ole olemassa
+* käyttäjän luominen onnistuu jos pyyntö on parametriensa puolesta validi
+* käyttäjän kirjautuminen onnistuu jos salasana oiken
+* kaikkien käyttäjien listaa ei näe ilman validin tokenin liittämistä pyynnön Authorization-headeriin
+* kaikkien käyttäjien listaa näytetään jos pyynnön Authorization-headerissa on validin token
+
+Testatessa emme halua käyttää "tuotantokäytössä" olevaa tietokantaa. Muuta ConfigurationServiceä siten, että se tarjoaa sekä tuotanto- että testausympäristön konfiguraatiot. Tarkoitus on ajaa testit siten, että kaikki palvelut on käynnistetty testausmoodiin (eli niille on annettu konfiguraatioapin testikonfiguraatiot tarjoava url). 
+
+Varaa testejä varten tietokanta [täältä]() Testien käyttämä tietokanta pitäisi pystyä tyhjentämään testiajojen välissä. Asia olisi suhteellisen helppo hoitaa, mutta jätämme kuitenkin tehtävän tältä viikolta.
+
+
+
