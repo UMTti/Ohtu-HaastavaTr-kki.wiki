@@ -123,10 +123,25 @@ Laajenna ApiClientiä siten että voit käyttä sen avulla uutta palvelua. Muist
 
 ### osa 5: cleaner code
 
-Huomaat että erityisesti HTTP-pyyntöjä tekevässä koodissa on paljon toisteisuutta, ja sama toisteisuus on levinnyt useaan projektiin
+Huomaat että erityisesti HTTP-pyyntöjä tekevässä koodissa on paljon toisteisuutta, ja sama toisteisuus on levinnyt useaan projektiin. Eriytä toisteisuus kisjastoon nimeltään esim. RestLib, joka voi näyttää esim seuraavalta:
 
 <pre>
+// create the object that encapsulates communication with api endpoints
+Http http = new Http();
+
+// 
+ApiResponse response = http.get(http.endpointFor().persons());
+                
+if (response.ok()) {
+   for (Person person : response.body(new Person[0])) {
+      System.out.println(person);
+   }
+} else {
+   System.out.println(response.error());    
+}
 </pre>
+
+
 
 ### osa 6: conf-palvelu
 
