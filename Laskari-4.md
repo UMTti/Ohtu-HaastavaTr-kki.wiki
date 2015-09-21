@@ -1,5 +1,3 @@
-Laskari 4 
-
 ## 1. Git: stash
 
 Lue [http://git-scm.com/book/en/Git-Tools-Stashing](http://git-scm.com/book/en/Git-Tools-Stashing) kohtaan Un-applying a Stash asti.
