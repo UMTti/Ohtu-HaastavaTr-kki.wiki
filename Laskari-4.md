@@ -38,8 +38,6 @@ Oletetaan että olet repositoriossa, jossa on ainakin kaksi branchia: master ja 
 * xxx on palannut!
 * HUOM: koko id:tä ei komennossa tarvitse antaa, riittää antaa alusta niin monta merkkiä, että niiden perusteella id voidaan päätellä yksikäsitteisesti repositoriosi historiassa
 
-Muutetaan Uutislukija käyttämään Gradlea jotenkin 
-
 ##3-10 (8 pistettä) Webissä toimiva uutislukija ja Continuous deployment pipeline
 
 Tehtävänä on toteuttaa [Spark-sovelluskehysen](http://sparkjava.com/) avulla [uutislukijasta](https://github.com/hy-ohtu/UutisLukija) webissä toimiva versio. Ohjelma voi näyttää esimerkiksi seuraavalta https://spark-testi.herokuapp.com/
