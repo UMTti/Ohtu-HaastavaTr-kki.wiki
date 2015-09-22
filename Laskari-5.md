@@ -60,7 +60,7 @@ public void execute() throws MojoExecutionException, MojoFailureException {
 ```
 
 Mojostamme puuttuu vielä annotaatio, josta Maven generoi plugin descriptorin.
-Esimerkiksi "@goal lahetys" täyttää plugin descriptorin kyseistä mojoa vastaavan goal-elementin arvolla lahetys. Eli mojoa voi nyt kutsua goalilla lahetys!
+Esimerkiksi "@goal lahetys" täyttää plugin descriptorin kyseistä mojoa vastaavan goal-elementin arvolla lahetys.
 
 Useat maven pluginit vaativat käyttäjältä parametreja. Esimerkiksi polun generoituihin raportteihin. Seuraava koodin pätkä määrittelee parametrin viesti jonka oletusarvo on "Hello Mojo!". Huomaa että parametrillä on sama nimi kuin aiemmin määrittelemällämme attribuutilla.
 
@@ -91,7 +91,7 @@ Lisätään vielä Mojollemme goali ja kerrotaan että goalin suoritus ei vaadi 
 public class ViestiMojo //...
 ```
 
-That's it! Voit nyt ajaa pluginisi seuraavalla komennolla:
+Voit nyt ajaa pluginisi seuraavalla komennolla:
 ```
 $ mvn GROUPID:ARTIFACTID:1.0-SNAPSHOT:lahetys
 ```
@@ -100,7 +100,7 @@ Parametrin viesti arvon voi syöttää monella tavalla.
 
 Komentorivillä:
 ```
-$ mvn GROUPID:ARTIFACTID:1.0-SNAPSHOT:lahetys -Dlahetys.viesti="Hello Everybody"
+$ mvn GROUPID:ARTIFACTID:1.0-SNAPSHOT:lahetys -Dlahetys.viesti="Hello Maven!"
 ```
 
 Jos olet liittänyt pluginisi johonkin projektiisi voit muokata parametrin arvoa esimerkiksi seuraavilla tavoilla:
