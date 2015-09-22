@@ -3,6 +3,8 @@
 Selvitä itsellesi mitä maven pluginilla tarkoitetaan:
 http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-programming-maven.html#writing-plugins-what-is-plugin
 
+Tehtyäsi tämän tehtävän olet tehnyt yksinkertaisen maven pluginin, joka tulostaa syöttämäsi merkkijonon info-lokiin. Tehtävä tarjoaa perustan myös paljon haastavamman pluginin kirjoitukseen.
+
 Plugin Descriptor määrittelee mm. Maven pluginin mojot, niiden käyttäytymisen ja paljon muuta. Emme kirjoita tässä tehtävässä omaa descriptoria vaan annamme Mavenin generoida descriptorin puolestamme. Tutustu silti päälipuolisesti seuraavan sivun sisältöön:
 http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-plugin-descriptor.html
 
