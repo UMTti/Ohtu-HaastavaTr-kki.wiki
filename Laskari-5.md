@@ -1,18 +1,18 @@
 ## 1. Hello Maven!
 
-Selvitä itsellesi mitä maven pluginilla tarkoitetaan:
+Selvitä itsellesi mitä Maven-pluginilla tarkoitetaan:
 http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-programming-maven.html#writing-plugins-what-is-plugin
 
-Tehtyäsi tämän tehtävän olet tehnyt yksinkertaisen maven pluginin, joka tulostaa syöttämäsi merkkijonon info-lokiin. Tehtävä tarjoaa perustan myös paljon haastavamman pluginin kirjoitukseen.
+Tehtyäsi tämän tehtävän olet tehnyt yksinkertaisen Maven pluginin, joka tulostaa syöttämäsi merkkijonon info-lokiin. Tehtävä tarjoaa perustan myös paljon haastavamman pluginin kirjoitukseen.
 
-Plugin Descriptor määrittelee mm. Maven pluginin mojot, niiden käyttäytymisen ja paljon muuta. Emme kirjoita tässä tehtävässä omaa descriptoria vaan annamme Mavenin generoida descriptorin puolestamme. Tutustu silti päälipuolisesti seuraavan sivun sisältöön:
+Plugin Descriptor määrittelee mm. Maven pluginin Mojot, niiden käyttäytymisen ja paljon muuta. Emme kirjoita tässä tehtävässä omaa descriptoria vaan annamme Mavenin generoida descriptorin puolestamme. Tutustu silti päälipuolisesti seuraavan sivun sisältöön:
 http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-plugin-descriptor.html
 
-Maven plugin koostuu joukosta Mojoja, joista jokainen on oma Javaluokkansa. Mojoa vastaava javaluokka sisältää joukon annotaatioita, jotka kertovat Mavenille kuinka pluginia vastaava descriptori luodaan.
+Maven plugin koostuu joukosta Mojoja, joista jokainen on oma javaluokkansa. Mojoa vastaava javaluokka sisältää joukon annotaatioita, jotka kertovat Mavenille kuinka pluginia vastaava descriptori luodaan.
 
-Ennen kuin voimme aloittaa Mojojen koodauksen on luotava uusi Maven projekti.
+Ennen kuin voimme aloittaa Mojojen koodauksen on luotava uusi Maven projekti. Maven Archetype pluginin generate goal luo tyhjän pluginille sopivan projektin:
 ```
-Maven Archetype pluginin generate goal luo tyhjän pluginille sopivan projektin:mvn archetype:generate \
+mvn archetype:generate \
         -DgroupId=GROUPID \
         -DartifactId=PLUGININ_NIMI-maven-plugin \
         -DarchetypeGroupId=org.apache.maven.archetypes \
@@ -24,10 +24,10 @@ https://maven.apache.org/guides/mini/guide-naming-conventions.html
 Huom! ArtifactId on hyvä määritellä muodossa:
 PLUGININ_NIMI-maven-plugin, tai maven-PLUGININ_NIMI-plugin
 
-Uusi projektisi sisältää nyt pomin ja esimekki Mojon. Tärkeimpänä huomiona pomin elementti <packagin>, joka määrittelee pakkauksen olevan muotoa maven-plugin. Elementti muuttaa Mavenin lifecycliä siten että Plugin Descriptor luodaan automaattisesti ajamalla mvn install projekti kansiossa. Lue lisää aiheesta täältä:
+Uusi projektisi sisältää nyt POMin ja esimekki Mojon. Tärkeimpänä huomiona POM:in elementti <packagin>, joka määrittelee pakkauksen olevan muotoa maven-plugin. Elementti muuttaa Mavenin lifecycle:ä siten, että Plugin Descriptor luodaan automaattisesti ajamalla mvn install projektin kansiossa. Lue lisää aiheesta täältä:
 http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-custom-plugin.html#writing-plugins-sect-creating-plugin-project
 
-Kirjoitetaan seuraavaksi pluginimme ensimmäisen Mojon! Luo samaan kansioon esimerkki mojon kanssa javaluokka ViestiMojo.java:
+Kirjoitetaan seuraavaksi pluginimme ensimmäinen Mojo! Luo samaan kansioon esimerkki Mojon kanssa javaluokka ViestiMojo.java:
 ```
 public class ViestiMojo {
     //...
@@ -62,9 +62,9 @@ public void execute() throws MojoExecutionException, MojoFailureException {
 ```
 
 Mojostamme puuttuu vielä annotaatio, josta Maven generoi plugin descriptorin.
-Esimerkiksi "@goal lahetys" täyttää plugin descriptorin kyseistä mojoa vastaavan goal-elementin arvolla lahetys.
+Esimerkiksi "@goal lahetys" täyttää plugin descriptorin kyseistä Mojoa vastaavan goal-elementin arvolla lahetys.
 
-Useat maven pluginit vaativat käyttäjältä parametreja. Esimerkiksi polun generoituihin raportteihin. Seuraava koodin pätkä määrittelee parametrin viesti jonka oletusarvo on "Hello Mojo!". Huomaa että parametrillä on sama nimi kuin aiemmin määrittelemällämme attribuutilla.
+Useat Maven pluginit vaativat käyttäjältä parametreja. Esimerkiksi polun generoituihin raportteihin. Seuraava koodin pätkä määrittelee parametrin viesti, jonka oletusarvo on "Hello Mojo!". Huomaa että parametrillä on sama nimi kuin aiemmin määrittelemällämme attribuutilla.
 
 ```
 //...
