@@ -24,10 +24,10 @@ https://maven.apache.org/guides/mini/guide-naming-conventions.html
 Huom! ArtifactId on hyvä määritellä muodossa:
 PLUGININ_NIMI-maven-plugin, tai maven-PLUGININ_NIMI-plugin
 
-Uusi projektisi sisältää nyt POMin ja esimekki Mojon. Tärkeimpänä huomiona POM:in elementti <packagin>, joka määrittelee pakkauksen olevan muotoa maven-plugin. Elementti muuttaa Mavenin lifecycle:ä siten, että Plugin Descriptor luodaan automaattisesti ajamalla mvn install projektin kansiossa. Lue lisää aiheesta täältä:
+Uusi projektisi sisältää nyt POM:n ja esimekki Mojon. Tärkeimpänä huomiona POM:n elementti <packagin>, joka määrittelee pakkauksen olevan muotoa maven-plugin. Elementti muuttaa Mavenin lifecycle:ä siten, että Plugin Descriptor luodaan automaattisesti ajamalla mvn install projektin kansiossa. Lue lisää aiheesta täältä:
 http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-custom-plugin.html#writing-plugins-sect-creating-plugin-project
 
-Kirjoitetaan seuraavaksi pluginimme ensimmäinen Mojo! Luo samaan kansioon esimerkki Mojon kanssa javaluokka ViestiMojo.java:
+Kirjoitetaan seuraavaksi pluginimme ensimmäinen Mojo! Luo samaan kansioon esimerkki Mojon kanssa luokka ViestiMojo.java:
 ```
 public class ViestiMojo {
     //...
@@ -43,7 +43,7 @@ public class ViestiMojo extends AbstractMojo {
 }
 ```
 
-Selvitä itsellesi mitkä tärkeät metodit AbstractMojo tarjoaa:
+Selvitä itsellesi, mitkä tärkeät metodit AbstractMojo tarjoaa:
 http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-custom-plugin.html#writing-plugins-simple-java-mojo
 
 Ja ota selvää loggauksen eri tasoista:
@@ -79,7 +79,7 @@ private Object viesti;
 //...
 ```
 
-Lisätään vielä Mojollemme goali ja kerrotaan että goalin suoritus ei vaadi projektia:
+Lisätään vielä Mojollemme goal ja kerrotaan että goalin suoritus ei vaadi projektia:
 ```
 //...
 /**
