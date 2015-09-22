@@ -1,1 +1,143 @@
-Laskari 5
+## 1. Hello Maven!
+
+Selvitä itsellesi mitä maven pluginilla tarkoitetaan:
+http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-programming-maven.html#writing-plugins-what-is-plugin
+
+Plugin Descriptor määrittelee mm. Maven pluginin mojot, niiden käyttäytymisen ja paljon muuta. Emme kirjoita tässä tehtävässä omaa descriptoria vaan annamme Mavenin generoida descriptorin puolestamme. Tutustu silti päälipuolisesti seuraavan sivun sisältöön:
+http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-plugin-descriptor.html
+
+Maven plugin koostuu joukosta Mojoja, joista jokainen on oma Javaluokkansa. Mojoa vastaava javaluokka sisältää joukon annotaatioita, jotka kertovat Mavenille kuinka pluginia vastaava descriptori luodaan.
+
+Ennen kuin voimme aloittaa Mojojen koodauksen on luotava uusi Maven projekti.
+```
+Maven Archetype pluginin generate goal luo tyhjän pluginille sopivan projektin:mvn archetype:generate \
+        -DgroupId=GROUPID \
+        -DartifactId=PLUGININ_NIMI-maven-plugin \
+        -DarchetypeGroupId=org.apache.maven.archetypes \
+        -DarchetypeArtifactId=maven-archetype-mojo
+```
+Jos nimeämiskäytännöt ovat sinulle vielä epäselviä niin lue tämä:
+https://maven.apache.org/guides/mini/guide-naming-conventions.html
+
+Huom! ArtifactId on hyvä määritellä muodossa:
+PLUGININ_NIMI-maven-plugin, tai maven-PLUGININ_NIMI-plugin
+
+Uusi projektisi sisältää nyt pomin ja esimekki Mojon. Tärkeimpänä huomiona pomin elementti <packagin>, joka määrittelee pakkauksen olevan muotoa maven-plugin. Elementti muuttaa Mavenin lifecycliä siten että Plugin Descriptor luodaan automaattisesti ajamalla mvn install projekti kansiossa. Lue lisää aiheesta täältä:
+http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-custom-plugin.html#writing-plugins-sect-creating-plugin-project
+
+Kirjoitetaan seuraavaksi pluginimme ensimmäisen Mojon! Luo samaan kansioon esimerkki mojon kanssa javaluokka ViestiMojo.java:
+```
+public class ViestiMojo {
+    //...
+    }
+```
+
+Jokaisen pluginin on toteutettava rajapinta org.apache.maven.plugin.Mojo
+Me toteutamme rajapinnan perimällä org.apache.maven.plugin.AbstractMojo luokan.
+
+```
+public class ViestiMojo extends AbstractMojo {
+    //...
+}
+```
+
+Selvitä itsellesi mitkä tärkeät metodit AbstractMojo tarjoaa:
+http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-custom-plugin.html#writing-plugins-simple-java-mojo
+
+Ja ota selvää loggauksen eri tasoista:
+http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-custom-plugin.html#writing-plugins-sect-logging
+
+Lisätään Mojoon attribuutti viesti ja metodi jolla viesti lähetetään info-lokiin.
+
+```
+//...
+private Object viesti;
+
+public void execute() throws MojoExecutionException, MojoFailureException {
+    getLog().info(viesti.toString());
+}
+//...
+```
+
+Mojostamme puuttuu vielä annotaatio, josta Maven generoi plugin descriptorin.
+Esimerkiksi "@goal lahetys" täyttää plugin descriptorin kyseistä mojoa vastaavan goal-elementin arvolla lahetys. Eli mojoa voi nyt kutsua goalilla lahetys!
+
+Useat maven pluginit vaativat käyttäjältä parametreja. Esimerkiksi polun generoituihin raportteihin. Seuraava koodin pätkä määrittelee parametrin viesti jonka oletusarvo on "Hello Mojo!". Huomaa että parametrillä on sama nimi kuin aiemmin määrittelemällämme attribuutilla.
+
+```
+//...
+/**
+* Olio, joka tulostetaan logiin.
+*
+* @parameter 
+*      expression="${lahetys.viesti}" 
+*      default-value="Hello Mojo!"    
+*/
+private Object viesti;
+//...
+```
+
+Lisätään vielä Mojollemme goali ja kerrotaan että goalin suoritus ei vaadi projektia:
+```
+//...
+/**
+ * Määritellään mojon maaliksi message. Message tulostaa annetun viestin
+ * komentoriville.
+ *
+ * @goal lahetys
+ * @requiresProject false
+ * 
+ */
+public class ViestiMojo //...
+```
+
+That's it! Voit nyt ajaa pluginisi seuraavalla komennolla:
+```
+$ mvn GROUPID:ARTIFACTID:1.0-SNAPSHOT:lahetys
+```
+
+Parametrin viesti arvon voi syöttää monella tavalla.
+
+Komentorivillä:
+```
+$ mvn GROUPID:ARTIFACTID:1.0-SNAPSHOT:lahetys -Dlahetys.viesti="Hello Everybody"
+```
+
+Jos olet liittänyt pluginisi johonkin projektiisi voit muokata parametrin arvoa esimerkiksi seuraavilla tavoilla:
+
+```
+<project>
+    ...
+        <properties>
+                <lahetys.viesti>Hello Maven</lahetys.viesti>
+        </properties>
+</project>
+```
+
+...tai määrittelemällä suoraan pluginin konfiguraation kautta:
+```
+<project>
+    ...
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>GROUPID</groupId>
+                    <artifactId>PLUGINISI_NIMI-maven-plugin</artifactId>
+                    <version>1.0-SNAPSHOT</version>
+                    <configuration>
+                        <viesti>Hello Maven!</viesti>
+                     </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    ...
+</project>
+```
+
+Selvitä kuinka voit lyhentää komennon muotoon: ```$ mvn PLUGININ_NIMI:lahetys``` 
+http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-custom-plugin.html#writing-plugins-sect-plugin-prefix
+
+Eli jos pluginisi artifactId on viesti-maven-plugin tulisi pluginin toimia komennolla:
+```
+$ mvn viesti:lahetys -Dlahetys.viesti="Hello Maven!"
+```
