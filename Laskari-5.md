@@ -91,10 +91,16 @@ Lisätään vielä Mojollemme goali ja kerrotaan että goalin suoritus ei vaadi 
 public class ViestiMojo //...
 ```
 
+Mene plugin projektisi juureen ja aja:
+```
+$ mvn install
+```
+
 Voit nyt ajaa pluginisi seuraavalla komennolla:
 ```
 $ mvn GROUPID:ARTIFACTID:1.0-SNAPSHOT:lahetys
 ```
+Voimme ajaa pluginin miltä tahansa polulta, koska määrittelimme, että lahetys goal ei tarvitse projektia toimiakseen.
 
 Parametrin viesti arvon voi syöttää monella tavalla.
 
