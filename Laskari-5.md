@@ -155,7 +155,7 @@ $ mvn viesti:lahetys -Dlahetys.viesti="Hello Maven!"
 
 *Laajenna* pluginiasi nyt siten, että sille voi antaa _kaksi_ parametria, joilla molemmilla on default-arvo. Laajennuksen jälkeen pluginisi tulisi toimia seuraavasti (epäoleellinen poistettu tulostuksesta):
 
-<code>
+```
 mluukkai@melkki:~$ mvn viesti:lahetys
 [INFO] Hello maven
 mluukkai@melkki:~$ 
@@ -163,7 +163,7 @@ mluukkai@melkki:~$ mvn viesti:lahetys -Dlahetys.tervehdys="Hei"
 [INFO] Hei maven
 mluukkai@melkki:~$ mvn viesti:lahetys -Dlahetys.tervehdys="Auf wiedersehen" -Dlahetys.viesti="plugin"
 [INFO] Auf wiedersehen plugin
-</code>
+```
 
 ## 3 Omaplugin 1
 
