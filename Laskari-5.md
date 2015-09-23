@@ -269,3 +269,67 @@ melkki$ mvn code:todo -Dtodo.rows=2
 ## 5 Hello gradle
 
 ## 6 "advanced" gradle
+
+# viikolla 8 tehtävää, joten joku yo dropattava tai allaolevia yhisteltävä
+
+## 7. git: commitin muutosten kumoaminen, branchin "siirtäminen"
+
+* huomaamme, että juuri tehty commit oli virhe, kumotaan se sanomalla <code>git revert HEAD --no-edit</code>
+  * HEAD siis viittaa siihen committiin minkä kohdalla nyt ollaan
+* syntyy uusi commit, jossa edellisessä tehdyt muutokset on kumottu
+  * ilman optiota __no-edit__ pääset editoimaan kumoamiseen liittyvään commitiin tulevaa viestiä 
+  * huom: sanomalla <code>git checkout HEAD^</code> pääsemme takaisin kumottuun tilanteeseen, eli mitään ei ole lopullisesti kadotettu
+* vastaavalla tavalla voidaan revertata mikä tahansa commit eli: <code>git revert kumottavancommitinid</code>
+
+## 8. git: branchin "siirtäminen"
+
+* tee repoosi branchi nimeltä haara ja tee masteriin ja haaraan committeja siten että saat aikaan seuraavankaltaisen tilanteen:
+
+<pre>
+/------master
+--
+   \---haara
+</pre>
+
+* eli sekä master että haara ovat edenneet muutamien commitien verran haarautumisen tapahduttua
+  * huom: komennolla <code>gitk --all</code> näet kaikki haarat, kokeile!
+* yhtäkkiä huomaat, että master:iin tekemäsi asiat eivät olekaan kovin hyviä ja haara:ssa on paljon parempaa tavaraa, haluaisitkin että haara:sta tulisi uusi master
+* tämä onnistuu kun menet masteriin ja annat komennon <code>git reset --hard haara</code>
+  * varmista että komento toimii oikein
+  * vanhan master-haarankaan tavarat eivät katoa mihinkään, jos niihin jostain syystä vielä halutaan palata
+
+## 9. Git: rebase
+
+Lue [http://git-scm.com/book/en/Git-Branching-Rebasing](http://git-scm.com/book/en/Git-Branching-Rebasing)
+
+Aikaansaa seuraavankaltainen tilanne
+
+<pre>
+------- master
+\
+ \--- haara
+</pre>
+
+"rebeissaa" haara masteriin, eli aikaansaa seuraava tilanne:
+
+<pre>
+------- master
+       \
+        \--- haara
+</pre>
+
+Varmista komennolla <code>gitk --all</code> että tilanne on haluttu.
+
+"mergeä" master vielä haaraan:
+
+<pre>
+-------
+       \     master
+        \--- haara
+</pre>
+
+Lopputuloksena pitäisi siis olla lineaarinen historia ja master sekä haara samassa. Varmista jälleen komennolla <code>gitk --all</code> että kaikki on kunnossa.
+
+Poista branch haara. Etsi googlaamalla komento jolla saat tuhottua branchin.
+
+Tämä oli kurssin viimeinen git-tehtävä. Muista pitää git-rutiiniasi yllä päivittäin/viikoittain. Jos olet tehnyt kurssin kaikki git-tehtävät, tulet saamaan kurssisuorituksen myös Versionhallinta-kurssista (1 op). Jos git-tehtäviä on jäänyt tekemättä, ota yhteyttä välittömästi jos haluat saada Ohtun lisäksi myös Versionhallinaopintopisteen.
