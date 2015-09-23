@@ -53,7 +53,7 @@ Lisätään Mojoon attribuutti _viesti_ ja metodi jolla viesti lähetetään inf
 
 ```
 //...
-private Object viesti;
+private Object viesti = "Hello maven!;
 
 public void execute() throws MojoExecutionException, MojoFailureException {
     getLog().info(viesti.toString());
@@ -61,30 +61,12 @@ public void execute() throws MojoExecutionException, MojoFailureException {
 //...
 ```
 
-Mojostamme puuttuu vielä annotaatio, josta Maven generoi plugin descriptorin.
-Esimerkiksi <code>@goal lahetys</code> täyttää plugin descriptorin kyseistä Mojoa vastaavan goal-elementin arvolla lahetys.
-
-Useat Maven pluginit vaativat käyttäjältä parametreja. Esimerkiksi polun generoituihin raportteihin. Seuraava koodin pätkä määrittelee parametrin viesti, jonka oletusarvo on "Hello Mojo!". Huomaa että parametrillä on sama nimi kuin aiemmin määrittelemällämme attribuutilla.
+Mojostamme puuttuu vielä annotaatio, josta Maven generoi plugin descriptorin. MAven-pluginit annototoidaan hieman erikoisella tavalla kommenttien sisään. Tehdään annotaatiot jotka määrittelevät Mojollemme goal:in sekä sen, että goalin suoritus ei vaadi projektia:
 
 ```
 //...
 /**
-* Olio, joka tulostetaan logiin.
-*
-* @parameter 
-*      expression="${lahetys.viesti}" 
-*      default-value="Hello Mojo!"    
-*/
-private Object viesti;
-//...
-```
-
-Lisätään vielä Mojollemme goal ja kerrotaan että goalin suoritus ei vaadi projektia:
-```
-//...
-/**
- * Määritellään mojon maaliksi message. Message tulostaa annetun viestin
- * komentoriville.
+ * Määritellään mojon goaliksi lahetys:
  *
  * @goal lahetys
  * @requiresProject false
@@ -98,15 +80,36 @@ Mene plugin projektisi juureen ja aja:
 $ mvn install
 ```
 
-Voit nyt ajaa pluginisi seuraavalla komennolla:
-```
-$ mvn GROUPID:ARTIFACTID:1.0-SNAPSHOT:lahetys
-```
-Voimme ajaa pluginin miltä tahansa polulta, koska määrittelimme, että lahetys goal ei tarvitse projektia toimiakseen.
+Plugin on nyt valmiina suoritettavaksi!
 
-Parametrin viesti arvon voi syöttää monella tavalla.
+Voit nyt suorittaa pluginisi seuraavalla komennolla:
+```
+$ mvn GROUPID:ARTIFACTID:VERSIO:lahetys
+```
+Voimme suorittaa pluginin missä tahansa hakemistossa, myös sellaisissa joissa ei ole pom.xml-tiedostoa, koska määrittelimme, että lahetys goal ei tarvitse projektia toimiakseen.
 
-Komentorivillä:
+Miksi plugin toimii nyt yhtäkkiä koneesi jokaisessa hakemistossa? Kun asennat pluginin komennolla _mvn install_ tallettuu pluginista generoitu jar-tiedosto koneesi hakemistossa _.m2_-sijaitsevaan lokaaliin maven-repositorioon. Kun suoritat pluginin, maven etsii pluginin koodia ensisijaisesti lokaalista repositoriosta.
+
+## 2 Pluginin parametrit
+
+Useat Maven pluginit vaativat käyttäjältä parametreja. Voimme määritellä annotaatioden avulla, että pluginimme goal _laheta_ ottaa parametrin nimeltään _viesti_, jonka oletusarvo on "Hello Mojo!". Huomaa että parametrillä on sama nimi kuin aiemmin määrittelemällämme attribuutilla.
+
+```
+public class ViestiMojo // 
+  /**
+  * Olio, joka tulostetaan logiin.
+  *
+  * @parameter 
+  *      expression="${lahetys.viesti}" 
+  *      default-value="I'm the default Hello maven"    
+  */
+  //...
+}
+```
+
+Voit suorittaa parametrin ottavan maven goalin monella eri tavalla.
+
+Parametrin arvo komentoriviltä määritellään seuraavasti:
 ```
 $ mvn GROUPID:ARTIFACTID:1.0-SNAPSHOT:lahetys -Dlahetys.viesti="Hello Maven!"
 ```
@@ -149,3 +152,7 @@ Eli jos pluginisi artifactId on viesti-maven-plugin tulisi pluginin toimia komen
 ```
 $ mvn viesti:lahetys -Dlahetys.viesti="Hello Maven!"
 ```
+
+## 3 Omaplugin 1
+
+## 4 Omaplugin 2
