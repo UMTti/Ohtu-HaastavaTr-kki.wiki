@@ -111,7 +111,7 @@ Voit suorittaa parametrin ottavan maven goalin monella eri tavalla.
 
 Parametrin arvo komentoriviltä määritellään seuraavasti:
 ```
-$ mvn GROUPID:ARTIFACTID:1.0-SNAPSHOT:lahetys -Dlahetys.viesti="Hello Maven!"
+$ mvn GROUPID:ARTIFACTID:VERSIO:lahetys -Dlahetys.viesti="Hello Maven!"
 ```
 
 Jos olet liittänyt pluginisi johonkin projektiisi voit muokata parametrin arvoa esimerkiksi seuraavilla tavoilla:
@@ -134,7 +134,7 @@ Jos olet liittänyt pluginisi johonkin projektiisi voit muokata parametrin arvoa
                 <plugin>
                     <groupId>GROUPID</groupId>
                     <artifactId>PLUGINISI_NIMI-maven-plugin</artifactId>
-                    <version>1.0-SNAPSHOT</version>
+                    <version>VERSIO</version>
                     <configuration>
                         <viesti>Hello Maven!</viesti>
                      </configuration>
