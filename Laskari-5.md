@@ -34,8 +34,8 @@ public class ViestiMojo {
 }
 ```
 
-Jokaisen pluginin on toteutettava rajapinta org.apache.maven.plugin.Mojo
-Me toteutamme rajapinnan perimällä org.apache.maven.plugin.AbstractMojo luokan.
+Jokaisen pluginin on toteutettava rajapinta <code>org.apache.maven.plugin.Mojo</code>.
+Me toteutamme rajapinnan perimällä luokan <code>org.apache.maven.plugin.AbstractMojo</code>.
 
 ```
 public class ViestiMojo extends AbstractMojo {
@@ -49,7 +49,7 @@ http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-custom-plug
 Ja ota selvää loggauksen eri tasoista:
 http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-custom-plugin.html#writing-plugins-sect-logging
 
-Lisätään Mojoon attribuutti viesti ja metodi jolla viesti lähetetään info-lokiin.
+Lisätään Mojoon attribuutti _viesti_ ja metodi jolla viesti lähetetään info-lokiin.
 
 ```
 //...
@@ -62,7 +62,7 @@ public void execute() throws MojoExecutionException, MojoFailureException {
 ```
 
 Mojostamme puuttuu vielä annotaatio, josta Maven generoi plugin descriptorin.
-Esimerkiksi "@goal lahetys" täyttää plugin descriptorin kyseistä Mojoa vastaavan goal-elementin arvolla lahetys.
+Esimerkiksi <code>@goal lahetys</code> täyttää plugin descriptorin kyseistä Mojoa vastaavan goal-elementin arvolla lahetys.
 
 Useat Maven pluginit vaativat käyttäjältä parametreja. Esimerkiksi polun generoituihin raportteihin. Seuraava koodin pätkä määrittelee parametrin viesti, jonka oletusarvo on "Hello Mojo!". Huomaa että parametrillä on sama nimi kuin aiemmin määrittelemällämme attribuutilla.
 
