@@ -193,7 +193,7 @@ melkki$  mvn code:tree
 [INFO] ------------------------------------------------------------------------
 </pre>
 
-Goal todo joka etsii projektin koodista kaikki paikat, joissa lukee _// TODO:_ ja näyttää rivin jälkeiset 5 riviä ao esimerkin mukaan:
+Tee seuraavaksi goal _todo_ joka etsii projektin koodista kaikki paikat, joissa lukee _// TODO:_ ja näyttää rivin jälkeiset 5 riviä ao esimerkin mukaan:
 
 <pre>
 melkki$ mvn code:todo
