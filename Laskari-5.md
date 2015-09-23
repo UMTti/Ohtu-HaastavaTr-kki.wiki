@@ -158,7 +158,6 @@ $ mvn viesti:lahetys -Dlahetys.viesti="Hello Maven!"
 ```
 mluukkai@melkki:~$ mvn viesti:lahetys
 [INFO] Hello maven
-mluukkai@melkki:~$ 
 mluukkai@melkki:~$ mvn viesti:lahetys -Dlahetys.tervehdys="Hei"
 [INFO] Hei maven
 mluukkai@melkki:~$ mvn viesti:lahetys -Dlahetys.tervehdys="Auf wiedersehen" -Dlahetys.viesti="plugin"
@@ -168,3 +167,7 @@ mluukkai@melkki:~$ mvn viesti:lahetys -Dlahetys.tervehdys="Auf wiedersehen" -Dla
 ## 3 Omaplugin 1
 
 ## 4 Omaplugin 2
+
+## 5 Hello gradle
+
+## 6 "advanced" gradle
