@@ -168,7 +168,7 @@ mluukkai@melkki:~$ mvn viesti:lahetys -Dlahetys.tervehdys="Auf wiedersehen" -Dla
 
 Tehdään plugin, jonka avulla ...
 
-Goal _tree_ näyttää unixin tree-komennon tavoin mitä koodi- ja testitiedostoja ohjelman src-hakemiston alta löytyy-
+Goal _tree_ näyttää unixin tree-komennon tavoin mitä koodi- ja testitiedostoja ohjelman src-hakemiston alta löytyy:
 
 <pre>
 melkki$  mvn code:tree               
@@ -177,8 +177,6 @@ melkki$  mvn code:tree
 [INFO] ------------------------------------------------------------------------
 [INFO] Building OhtuVarasto 1.0-SNAPSHOT
 [INFO] ------------------------------------------------------------------------
-[INFO] 
-[INFO] --- code-maven-plugin:0.0.1:tree (default-cli) @ OhtuVarasto ---
 [INFO] 
 [INFO]   ohtu
 [INFO]       ohtuvarasto
@@ -202,9 +200,6 @@ melkki$ mvn code:todo
 [INFO] ------------------------------------------------------------------------
 [INFO] Building OhtuVarasto 1.0-SNAPSHOT
 [INFO] ------------------------------------------------------------------------
-[INFO] 
-[INFO] --- code-maven-plugin:0.0.1:todo (default-cli) @ OhtuVarasto ---
-[INFO] 
 [INFO] 
 [INFO] Main.java
 [INFO] 
@@ -245,9 +240,6 @@ melkki$ mvn code:todo -Dtodo.rows=2
 [INFO] ------------------------------------------------------------------------
 [INFO] Building OhtuVarasto 1.0-SNAPSHOT
 [INFO] ------------------------------------------------------------------------
-[INFO] 
-[INFO] --- code-maven-plugin:0.0.1:todo (default-cli) @ OhtuVarasto ---
-[INFO] 
 [INFO] 
 [INFO] Main.java
 [INFO] 
