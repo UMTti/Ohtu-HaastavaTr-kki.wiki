@@ -164,7 +164,113 @@ mluukkai@melkki:~$ mvn viesti:lahetys -Dlahetys.tervehdys="Auf wiedersehen" -Dla
 [INFO] Auf wiedersehen plugin
 ```
 
-## 3 Omaplugin 1
+## 3 code-plugin
+
+Tehdään plugin, jonka avulla ...
+
+Goal _tree_ näyttää unixin tree-komennon tavoin mitä koodi- ja testitiedostoja ohjelman src-hakemiston alta löytyy-
+
+<pre>
+melkki$  mvn code:tree               
+[INFO] Scanning for projects...
+[INFO]                                                                         
+[INFO] ------------------------------------------------------------------------
+[INFO] Building OhtuVarasto 1.0-SNAPSHOT
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] --- code-maven-plugin:0.0.1:tree (default-cli) @ OhtuVarasto ---
+[INFO] 
+[INFO]   ohtu
+[INFO]       ohtuvarasto
+[INFO]           Main.java
+[INFO]           Varasto.java
+[INFO] 
+[INFO]   ohtu
+[INFO]       ohtuvarasto
+[INFO]           VarastoTest.java
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+</pre>
+
+Goal todo joka etsii projektin koodista kaikki paikat, joissa lukee _// TODO:_ ja näyttää rivin jälkeiset 5 riviä ao esimerkin mukaan:
+
+<pre>
+melkki$ mvn code:todo
+[INFO] Scanning for projects...
+[INFO]                                                                         
+[INFO] ------------------------------------------------------------------------
+[INFO] Building OhtuVarasto 1.0-SNAPSHOT
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] --- code-maven-plugin:0.0.1:todo (default-cli) @ OhtuVarasto ---
+[INFO] 
+[INFO] 
+[INFO] Main.java
+[INFO] 
+[INFO]   6          // TODO: kokeile paremmilla syötteillä
+[INFO]   7          Varasto mehua = new Varasto(100.0);
+[INFO]   8          Varasto olutta = new Varasto(100.0, 20.2);
+[INFO]   9  
+[INFO]  10          System.out.println("Luonnin jälkeen:");
+[INFO]  11          System.out.println("Mehuvarasto: " + mehua);
+[INFO] 
+[INFO] 
+[INFO] Varasto.java
+[INFO] 
+[INFO]   9      // TODO: kutsu täältä 2 parametrista konstruktoria
+[INFO]  10      
+[INFO]  11      public Varasto(double tilavuus) {
+[INFO]  12          if (tilavuus > 0.0) {
+[INFO]  13              this.tilavuus = tilavuus;
+[INFO]  14          } else {
+[INFO] 
+[INFO]  75      // TODO: tulostus englanniksi
+[INFO]  76      
+[INFO]  77      public String toString() {
+[INFO]  78          return ("saldo = " + saldo + ", vielä tilaa " + paljonkoMahtuu());
+[INFO]  79      }
+[INFO]  80  }
+[INFO] 
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+</pre>
+
+todo-goalissa näytettävien rivien määrä konfiguroitavissa:
+
+<pre>
+melkki$ mvn code:todo -Dtodo.rows=2
+[INFO] Scanning for projects...
+[INFO]                                                                         
+[INFO] ------------------------------------------------------------------------
+[INFO] Building OhtuVarasto 1.0-SNAPSHOT
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] --- code-maven-plugin:0.0.1:todo (default-cli) @ OhtuVarasto ---
+[INFO] 
+[INFO] 
+[INFO] Main.java
+[INFO] 
+[INFO]   6          // TODO: kokeile paremmilla syötteillä
+[INFO]   7          Varasto mehua = new Varasto(100.0);
+[INFO]   8          Varasto olutta = new Varasto(100.0, 20.2);
+[INFO] 
+[INFO] 
+[INFO] Varasto.java
+[INFO] 
+[INFO]   9      // TODO: kutsu täältä 2 parametrista konstruktoria
+[INFO]  10      
+[INFO]  11      public Varasto(double tilavuus) {
+[INFO] 
+[INFO]  75      // TODO: tulostus englanniksi
+[INFO]  76      
+[INFO]  77      public String toString() {
+[INFO] 
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+</pre>
 
 ## 4 Omaplugin 2
 
