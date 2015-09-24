@@ -166,9 +166,9 @@ mluukkai@melkki:~$ mvn viesti:lahetys -Dlahetys.tervehdys="Auf wiedersehen" -Dla
 
 ## 3 code-plugin
 
-Tehdään plugin, jonka avulla ...
+Tehdään plugin, jonka avulla käyttäjän on mahdollista tehdä erilaisia kyselyjä projektin lähdekoodiin.  Pluginistasi siis tulee tehdä sellainen, että se toimii ainoastaan projektin yhteydessä.
 
-Goal _tree_ näyttää unixin tree-komennon tavoin mitä koodi- ja testitiedostoja ohjelman src-hakemiston alta löytyy:
+Tee ensin goal _tree_, joka näyttää unixin tree-komennon tavoin mitä koodi- ja testitiedostoja ohjelman src-hakemiston alta löytyy:
 
 <pre>
 melkki$  mvn code:tree               
@@ -191,7 +191,7 @@ melkki$  mvn code:tree
 [INFO] ------------------------------------------------------------------------
 </pre>
 
-Tee seuraavaksi goal _todo_ joka etsii projektin koodista kaikki paikat, joissa lukee _// TODO:_ ja näyttää rivin jälkeiset 5 riviä ao esimerkin mukaan:
+Tee seuraavaksi goal _todo_, joka etsii projektin lähdekoodista kaikki paikat, joissa lukee _// TODO:_ ja näyttää rivin jälkeiset 5 riviä allaolevan esimerkin mukaan:
 
 <pre>
 melkki$ mvn code:todo
@@ -231,7 +231,7 @@ melkki$ mvn code:todo
 [INFO] ------------------------------------------------------------------------
 </pre>
 
-todo-goalissa näytettävien rivien määrä konfiguroitavissa:
+Tee todo-goalissa näytettävien rivien määrä konfiguroitavaksi:
 
 <pre>
 melkki$ mvn code:todo -Dtodo.rows=2
@@ -264,15 +264,21 @@ melkki$ mvn code:todo -Dtodo.rows=2
 [INFO] ------------------------------------------------------------------------
 </pre>
 
-## 4 Omaplugin 2
+## 4 Omaplugin 2 ??
 
-## 5 Hello gradle
+## 4 Hello gradle
 
-## 6 "advanced" gradle
+## 5 "advanced" gradle
 
 # viikolla 8 tehtävää, joten joku yo dropattava tai allaolevia yhisteltävä
 
-## 7. git: commitin muutosten kumoaminen, branchin "siirtäminen"
+
+
+## 6. git: commitin muutosten kumoaminen, branchin "siirtäminen" 
+
+_normaalin träkin tehtävä_
+
+Mene johonkin git-repositorioon, tee joku muutos ja commitoi se.
 
 * huomaamme, että juuri tehty commit oli virhe, kumotaan se sanomalla <code>git revert HEAD --no-edit</code>
   * HEAD siis viittaa siihen committiin minkä kohdalla nyt ollaan
@@ -281,7 +287,9 @@ melkki$ mvn code:todo -Dtodo.rows=2
   * huom: sanomalla <code>git checkout HEAD^</code> pääsemme takaisin kumottuun tilanteeseen, eli mitään ei ole lopullisesti kadotettu
 * vastaavalla tavalla voidaan revertata mikä tahansa commit eli: <code>git revert kumottavancommitinid</code>
 
-## 8. git: branchin "siirtäminen"
+## 7. git: branchin "siirtäminen"
+
+_normaalin träkin tehtävä_
 
 * tee repoosi branchi nimeltä haara ja tee masteriin ja haaraan committeja siten että saat aikaan seuraavankaltaisen tilanteen:
 
@@ -298,8 +306,9 @@ melkki$ mvn code:todo -Dtodo.rows=2
   * varmista että komento toimii oikein
   * vanhan master-haarankaan tavarat eivät katoa mihinkään, jos niihin jostain syystä vielä halutaan palata
 
-## 9. Git: rebase
+## 8. Git: rebase
 
+_normaalin träkin tehtävä_
 Lue [http://git-scm.com/book/en/Git-Branching-Rebasing](http://git-scm.com/book/en/Git-Branching-Rebasing)
 
 Aikaansaa seuraavankaltainen tilanne
