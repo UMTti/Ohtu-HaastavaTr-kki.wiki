@@ -264,8 +264,6 @@ melkki$ mvn code:todo -Dtodo.rows=2
 [INFO] ------------------------------------------------------------------------
 </pre>
 
-## 4 Omaplugin 2 ??
-
 ## 4 Hello gradle
 
 [Gradle](http://gradle.org/) on mavenia uudempi, erityisesti Android-maailmassa suosittu projektinhallinta/buildi-järjestelmä. 
@@ -277,6 +275,8 @@ Selvitä mitä kaikkia gradle-taskeja java-projeilla on. Tee ainakin seuraavat:
 * ajaa testit
 * riko joku testi ja katso miten gradle raportoi tilanteen
 * luoda projektista jar, jonka voi suorittaa komentoriviltä
+
+Jos olet NetBeansin käyttäjä, asenna NB:hen gradle-plugin.
 
 ## 5 "advanced" gradle
 
