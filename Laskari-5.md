@@ -268,11 +268,17 @@ melkki$ mvn code:todo -Dtodo.rows=2
 
 ## 4 Hello gradle
 
+[Gradle](http://gradle.org/) on mavenia uudempi, erityisesti Android-maailmassa suosittu projektinhallinta/buildi-järjestelmä. 
+
+Tutustu gradleen ja muuta [Ohtuvarastosta](https://github.com/mluukkai/ohtu2015/blob/master/viikko1/OhtuVarasto.zip) gradle.muotoon. 
+
+Selvitä mitä kaikkia gradle-taskeja java-projeilla on. Kokeile ainakin seuraavia:
+* käännä projekti
+* ajaa testit
+* riko joku testi ja katso miten gradle raportoi tilanteen
+* luoda projektista jar, jonka voi suorittaa komentoriviltä
+
 ## 5 "advanced" gradle
-
-# viikolla 8 tehtävää, joten joku yo dropattava tai allaolevia yhisteltävä
-
-
 
 ## 6. git: commitin muutosten kumoaminen, branchin "siirtäminen" 
 
