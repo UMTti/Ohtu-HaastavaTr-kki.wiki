@@ -272,7 +272,7 @@ melkki$ mvn code:todo -Dtodo.rows=2
 
 Tutustu gradleen ja muuta [Ohtuvarastosta](https://github.com/mluukkai/ohtu2015/blob/master/viikko1/OhtuVarasto.zip) gradle.muotoon. 
 
-Selvitä mitä kaikkia gradle-taskeja java-projeilla on. Kokeile ainakin seuraavia:
+Selvitä mitä kaikkia gradle-taskeja java-projeilla on. Tee ainakin seuraavat:
 * käännä projekti
 * ajaa testit
 * riko joku testi ja katso miten gradle raportoi tilanteen
