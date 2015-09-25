@@ -278,8 +278,15 @@ Selvitä mitä kaikkia gradle-taskeja java-projeilla on. Tee ainakin seuraavat:
 
 Jos olet NetBeansin käyttäjä, asenna NB:hen gradle-plugin.
 
-## 5 "advanced" gradle
+## 5 Spark with gradle
 
+Tee viime viikon webissä toimivasta uutislukijasta gradlella buildattava versio. Riittää, että pystyt kääntämään koodin, ajamaan testit ja generoimaan kaikki riippuvuudet sisältävät jar-tiedoston, jonka voi suorittaa seruaavaan tapaan:
+
+<pre>
+melkki$ java -jar spark_gradle-all.jar
+</pre>
+
+Jos et tehnyt tehtävää, voit ottaa pohjaksesi [esimerkkivastauksen](http://) 
 ## 6. git: commitin muutosten kumoaminen, branchin "siirtäminen" 
 
 _normaalin träkin tehtävä_
