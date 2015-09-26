@@ -5,12 +5,12 @@ http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-programming
 
 Tehtyäsi tämän tehtävän olet tehnyt yksinkertaisen Maven pluginin, joka tulostaa syöttämäsi merkkijonon info-lokiin. Tehtävä tarjoaa perustan myös paljon haastavamman pluginin kirjoitukseen.
 
-Plugin Descriptor määrittelee mm. Maven pluginin Mojot, niiden käyttäytymisen ja paljon muuta. Emme kirjoita tässä tehtävässä omaa descriptoria vaan annamme Mavenin generoida descriptorin puolestamme. Tutustu silti päälipuolisesti seuraavan sivun sisältöön:
+Plugin Descriptor määrittelee mm. Maven pluginin _Mojot_, niiden käyttäytymisen ja paljon muuta. Emme kirjoita tässä tehtävässä omaa descriptoria vaan annamme Mavenin generoida descriptorin puolestamme. Tutustu silti päälipuolisesti seuraavan sivun sisältöön:
 http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-plugin-descriptor.html
 
-Maven plugin koostuu joukosta Mojoja, joista jokainen on oma javaluokkansa. Mojoa vastaava javaluokka sisältää joukon annotaatioita, jotka kertovat Mavenille kuinka pluginia vastaava descriptori luodaan.
+Maven -lugin koostuu joukosta Mojoja, joista jokainen on oma javaluokkansa. Mojoa vastaava javaluokka sisältää joukon annotaatioita, jotka kertovat Mavenille kuinka pluginia vastaava descriptori luodaan.
 
-Ennen kuin voimme aloittaa Mojojen koodauksen on luotava uusi Maven projekti. Maven Archetype pluginin generate goal luo tyhjän pluginille sopivan projektin:
+Ennen kuin voimme aloittaa Mojojen koodauksen on luotava uusi Maven projekti. Maven _Archetype pluginin generate_ -goal luo tyhjän pluginille sopivan projektin:
 ```
 mvn archetype:generate \
         -DgroupId=GROUPID \
@@ -21,10 +21,10 @@ mvn archetype:generate \
 Jos nimeämiskäytännöt ovat sinulle vielä epäselviä niin lue tämä:
 https://maven.apache.org/guides/mini/guide-naming-conventions.html
 
-Huom! ArtifactId on hyvä määritellä muodossa:
+Huom! ArtifactId tulee määritellä muodossa:
 PLUGININ_NIMI-maven-plugin, tai maven-PLUGININ_NIMI-plugin
 
-Uusi projektisi sisältää nyt POM:n ja esimekki-Mojon. Tärkeimpänä huomiona POM:n elementti &lt;packaging&gt;, joka määrittelee pakkauksen olevan muotoa maven-plugin. Elementti muuttaa Mavenin lifecycle:ä siten, että Plugin Descriptor luodaan automaattisesti ajamalla _mvn install_ projektin kansiossa. Lue lisää aiheesta täältä:
+Uusi projektisi sisältää nyt POM:in ja esimekki-Mojon. Tärkeimpänä huomiona POM:n elementti &lt;packaging&gt;, joka määrittelee pakkauksen olevan muotoa maven-plugin. Elementti muuttaa Mavenin lifecycleä siten, että Plugin Descriptor luodaan automaattisesti ajamalla _mvn install_ projektin kansiossa. Lue lisää aiheesta täältä:
 http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-custom-plugin.html#writing-plugins-sect-creating-plugin-project
 
 Kirjoitetaan seuraavaksi pluginimme ensimmäinen Mojo! Luo samaan kansioon esimerkki-Mojon kanssa luokka <code>ViestiMojo.java</code>:
@@ -49,7 +49,7 @@ http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-custom-plug
 Ja ota selvää loggauksen eri tasoista:
 http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-custom-plugin.html#writing-plugins-sect-logging
 
-Lisätään Mojoon attribuutti _viesti_ ja metodi jolla viesti lähetetään info-lokiin.
+Lisätään Mojoon attribuutti _viesti_ ja metodi, jolla viesti lähetetään info-lokiin.
 
 ```
 //...
@@ -61,7 +61,7 @@ public void execute() throws MojoExecutionException, MojoFailureException {
 //...
 ```
 
-Mojostamme puuttuu vielä annotaatio, josta Maven generoi plugin descriptorin. MAven-pluginit annototoidaan hieman erikoisella tavalla kommenttien sisään. Tehdään annotaatiot jotka määrittelevät Mojollemme goal:in sekä sen, että goalin suoritus ei vaadi projektia:
+Mojostamme puuttuu vielä annotaatio, jonka perusteella Maven generoi plugin descriptorin. Maven-pluginit annototoidaan hieman erikoisella tavalla kommenttien sisään. Tehdään annotaatiot, jotka määrittelevät Mojollemme goalin sekä sen, että goalin suoritus ei vaadi projektia:
 
 ```
 //...
@@ -86,9 +86,9 @@ Voit nyt suorittaa pluginisi seuraavalla komennolla:
 ```
 $ mvn GROUPID:ARTIFACTID:VERSIO:lahetys
 ```
-Voimme suorittaa pluginin missä tahansa hakemistossa, myös sellaisissa joissa ei ole pom.xml-tiedostoa, koska määrittelimme, että lahetys goal ei tarvitse projektia toimiakseen.
+Voimme suorittaa pluginin missä tahansa hakemistossa, myös sellaisissa joissa ei ole pom.xml-tiedostoa, koska määrittelimme, että lahetys-goal ei tarvitse projektia toimiakseen.
 
-Miksi plugin toimii nyt yhtäkkiä koneesi jokaisessa hakemistossa? Kun asennat pluginin komennolla _mvn install_ tallettuu pluginista generoitu jar-tiedosto koneesi hakemistossa _.m2_-sijaitsevaan lokaaliin maven-repositorioon. Kun suoritat pluginin, maven etsii pluginin koodia ensisijaisesti lokaalista repositoriosta.
+Miksi plugin toimii nyt yhtäkkiä koneesi jokaisessa hakemistossa? Kun asennat pluginin komennolla _mvn install_ tallentuu pluginista generoitu jar-tiedosto koneesi hakemistossa _.m2_-sijaitsevaan lokaaliin maven-repositorioon. Kun suoritat pluginin, maven etsii pluginin koodia ensisijaisesti lokaalista repositoriosta.
 
 ## 2 Pluginin parametrit
 
