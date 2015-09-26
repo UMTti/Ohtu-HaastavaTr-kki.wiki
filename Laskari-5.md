@@ -107,7 +107,7 @@ public class ViestiMojo //
 }
 ```
 
-Voit suorittaa parametrin ottavan maven goalin monella eri tavalla.
+Voit suorittaa parametrin ottavan maven goalin muutamalla eri tavalla.
 
 Parametrin arvo komentoriviltä määritellään seuraavasti:
 ```
@@ -137,7 +137,7 @@ Jos olet liittänyt pluginisi johonkin projektiisi voit muokata parametrin arvoa
                     <version>VERSIO</version>
                     <configuration>
                         <viesti>Hello Maven!</viesti>
-                     </configuration>
+                    </configuration>
                 </plugin>
             </plugins>
         </build>
