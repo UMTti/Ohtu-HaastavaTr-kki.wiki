@@ -1,4 +1,4 @@
-## Tehtävät 1-5 REST-api ja mikropalveluarkitehtuuri
+## Tehtävät 1-6 REST-api ja mikropalveluarkitehtuuri
 
 Yksi viime aikoijen hypetermeistä ohjelmistokehityksessä on ollut _microservices_ eli suomeksi mikropalvelut. Wikipedian [määritelmä](https://en.wikipedia.org/wiki/Microservices):
 > In computing, microservices is a software architecture style in which complex applications are composed of small, independent processes communicating with each other using language-agnostic APIs. These services are small, highly decoupled and focus on doing a small task, facilitating a modular approach to system-building.
@@ -168,6 +168,8 @@ Palveluiden ja asiakkaan, tai kirjaston koodissa on kovakoodattuna urleja, palve
 Voit kovakoodata konfit ConfigurationServiceen, tai lukea ne esim. tiedostosta, tai tietokannasta.
 
 Edes konfugraatiopalvelimen osoitetta ei saa kovakoodata muihin komponentteihin, vaan ne saavat osoitteen _ympäristömuuttujan_ kautta.
+
+## seuraavat 2 eivät enää ole vaadittuja kurssin "normaalilaskareiksi", jos tavoittelet haastavien tehtävien lisäopintopisteitä, niin tee myös seuraavat
 
 ### osa 7: Tokenin itsenäinen validointi 
 
