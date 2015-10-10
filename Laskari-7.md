@@ -201,7 +201,17 @@ Testatessa emme halua käyttää "tuotantokäytössä" olevaa tietokantaa. Muuta
 Käytetään testausta varten tietokantaa, jonka mongodb-url on <code>mongodb://ohtu:ohtu@ds035664.mongolab.com:35664/tests</code>.  Testien käyttämä tietokanta pitäisi pystyä tyhjentämään testiajojen välissä. Voit hoitaa tyhjentämisen seuraavalla koodilla:
 
 <pre>
-koodi tähän
+    MongoClientURI connectionString = new MongoClientURI("mongodb://ohtu:ohtu@ds035664.mongolab.com:35664/tests");
+    MongoClient mongoClient = new MongoClient(connectionString);
+
+    MongoDatabase database = mongoClient.getDatabase("tests");    
+        
+    for (String collectionName : database.listCollectionNames()) {          
+        if ( collectionName.equals("system.indexes")) continue;
+        
+        MongoCollection collection = database.getCollection(collectionName);
+        collection.drop();
+    }
 </pre>
 
 Koodi edellyttää että projektilla on riippuvuutena [MongoDB Java-driver](http://docs.mongodb.org/ecosystem/drivers/java/).
