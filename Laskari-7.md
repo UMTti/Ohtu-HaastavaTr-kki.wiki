@@ -20,7 +20,7 @@ Myös POST-pyyntö kohdistuu tiettyyn url:iin. Pyynnön mukana lähtee viesti el
 
 Kloonaa Person-palvelun sisältämä repositorio https://github.com/mluukkai/PersonService 
 
-Palvelumme persistoivat oliot [MongoDB](https://www.mongodb.org/)-tietokantaan. Mongo on ns. dokumenttitietokanta. Hoidamme olioiden käsittelyn [Morphia](http://mongodb.github.io/morphia/)-kirjaston avulla, ja mongosta tehtävässä ei tarvitse tietää oikeastaan mitään. Jos et halua asentaa Mongoa koneellesi, valitse itsellesi vapaa tietokantainstanssi **TÄÄLTÄ**. 
+Palvelumme persistoivat oliot [MongoDB](https://www.mongodb.org/)-tietokantaan. Mongo on ns. dokumenttitietokanta. Hoidamme olioiden käsittelyn [Morphia](http://mongodb.github.io/morphia/)-kirjaston avulla, ja mongosta tehtävässä ei tarvitse tietää oikeastaan mitään. Jos et halua asentaa Mongoa koneellesi, valitse itsellesi vapaa tietokantainstanssi [täältä](https://github.com/hy-ohtu/ohtu2015/wiki/MongoDB). 
 
 Person-palvelu on toteutettu meille jo tutulla [Spark](http://sparkjava.com/)-frameworkilla. Palvelu on ekisteröitynyt kuuntelemaan seuraavia urleja eli "routeja":
 * _GET /ping_ palauttaa tietoja palvelusta
@@ -199,4 +199,3 @@ Varaa testejä varten tietokanta [täältä]() Testien käyttämä tietokanta pi
 ## kurssipalaute
 
 On taas aika perinteisen kurssipalautteen: [https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta](https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)
-
