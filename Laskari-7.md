@@ -1,7 +1,4 @@
-http://www.cs.helsinki.fi/group/koski/ 
-
-
-## Tehtävät 1-10 REST-api ja mikropalveluarkitehtuuri
+## Tehtävät 1-5 REST-api ja mikropalveluarkitehtuuri
 
 Yksi viime aikoijen hypetermeistä ohjelmistokehityksessä on ollut _microservices_ eli suomeksi mikropalvelut. Wikipedian [määritelmä](https://en.wikipedia.org/wiki/Microservices):
 > In computing, microservices is a software architecture style in which complex applications are composed of small, independent processes communicating with each other using language-agnostic APIs. These services are small, highly decoupled and focus on doing a small task, facilitating a modular approach to system-building.
@@ -197,5 +194,7 @@ Testatessa emme halua käyttää "tuotantokäytössä" olevaa tietokantaa. Muuta
 
 Varaa testejä varten tietokanta [täältä]() Testien käyttämä tietokanta pitäisi pystyä tyhjentämään testiajojen välissä. Asia olisi suhteellisen helppo hoitaa, mutta jätämme kuitenkin tehtävän tältä viikolta.
 
+## kurssipalaute
 
+On taas aika perinteisen kurssipalautteen: [https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta](https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)
 
